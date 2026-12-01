@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="t d">
+<title id="t">The receiver's steps</title>
+<desc id="d">Gain search, then the stored pair, else a scan of the grid, until a burst with the constant bits and audio is found; if not, back to the scan. If yes: alias check by level, lock, measure the period and sweep for the partner, hop the pair. A health check each second: a few seconds good stores the pair; one channel starving leads to a repair, at a limited rate, which measures the period and sweeps for the partner again.</desc>
+<g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#2B3440">
+<rect x="1" y="1" width="958" height="338" rx="14" fill="#F7F8FA" stroke="#D5DAE1" stroke-width="2"/>
+<rect x="20" y="40" width="124" height="54" rx="8" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="82.0" y="72.0" text-anchor="middle" font-weight="700" fill="#2B3440">Gain search</text>
+<rect x="176" y="40" width="176" height="54" rx="8" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="264.0" y="63.5" text-anchor="middle" font-weight="700" fill="#2B3440">Stored pair,</text>
+<text x="264.0" y="80.5" text-anchor="middle" font-weight="700" fill="#2B3440">else scan the grid</text>
+<polygon points="384,67.0 400,40 580,40 596,67.0 580,94 400,94" fill="#E3F2EE" stroke="#13866F" stroke-width="2"/>
+<text x="490.0" y="63.5" text-anchor="middle" font-weight="700" fill="#0E6B58">Burst with constant</text>
+<text x="490.0" y="80.5" text-anchor="middle" font-weight="700" fill="#0E6B58">bits and audio?</text>
+<rect x="640" y="40" width="140" height="54" rx="8" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="710.0" y="63.5" text-anchor="middle" font-weight="700" fill="#2B3440">Alias check</text>
+<text x="710.0" y="80.5" text-anchor="middle" font-weight="700" fill="#2B3440">by level</text>
+<rect x="820" y="40" width="120" height="54" rx="8" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="880.0" y="72.0" text-anchor="middle" font-weight="700" fill="#2B3440">Lock</text>
+<path d="M144,67.0 H166" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M176,67.0 l-10,-6 v12 z" fill="#3A4452"/>
+<path d="M352,67.0 H374" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M384,67.0 l-10,-6 v12 z" fill="#3A4452"/>
+<path d="M596,67.0 H630" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M640,67.0 l-10,-6 v12 z" fill="#3A4452"/>
+<text x="618" y="59.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#13866F">yes</text>
+<path d="M780,67.0 H810" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M820,67.0 l-10,-6 v12 z" fill="#3A4452"/>
+<path d="M490,94 V118 H264 V104" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M264,94 l-6,10 h12 z" fill="#3A4452"/>
+<text x="377" y="113" text-anchor="middle" font-size="12.5" font-weight="700" fill="#13866F">no</text>
+<rect x="740" y="170" width="200" height="54" rx="8" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="840.0" y="193.5" text-anchor="middle" font-weight="700" fill="#2B3440">Measure period,</text>
+<text x="840.0" y="210.5" text-anchor="middle" font-weight="700" fill="#2B3440">sweep for partner</text>
+<rect x="560" y="170" width="140" height="54" rx="8" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="630.0" y="202.0" text-anchor="middle" font-weight="700" fill="#2B3440">Hop the pair</text>
+<polygon points="300,197.0 316,170 504,170 520,197.0 504,224 316,224" fill="#E3F2EE" stroke="#13866F" stroke-width="2"/>
+<text x="410.0" y="193.5" text-anchor="middle" font-weight="700" fill="#0E6B58">Health</text>
+<text x="410.0" y="210.5" text-anchor="middle" font-weight="700" fill="#0E6B58">each second</text>
+<rect x="20" y="170" width="140" height="54" rx="8" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="90.0" y="202.0" text-anchor="middle" font-weight="700" fill="#2B3440">Store the pair</text>
+<path d="M880,94 V160" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M880,170 l-6,-10 h12 z" fill="#3A4452"/>
+<path d="M740,197.0 H710" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M700,197.0 l10,-6 v12 z" fill="#3A4452"/>
+<path d="M560,197.0 H530" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M520,197.0 l10,-6 v12 z" fill="#3A4452"/>
+<path d="M300,197.0 H170" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M160,197.0 l10,-6 v12 z" fill="#3A4452"/>
+<text x="230" y="189.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#13866F">a few seconds good</text>
+<rect x="560" y="272" width="180" height="54" rx="8" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="650.0" y="295.5" text-anchor="middle" font-weight="700" fill="#2B3440">Repair</text>
+<text x="650.0" y="312.5" text-anchor="middle" font-size="12.5" fill="#5B6573">(limited rate)</text>
+<path d="M410,224 V299.0 H550" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M560,299.0 l-10,-6 v12 z" fill="#3A4452"/>
+<text x="418" y="254" text-anchor="start" font-size="12.5" font-weight="700" fill="#13866F">one channel starves</text>
+<path d="M740,299.0 H840 V234" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M840,224 l-6,10 h12 z" fill="#3A4452"/>
+</g>
+</svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="322" viewBox="0 0 720 322" role="img" aria-labelledby="t d">
+<title id="t">Block floating point: the mantissa window and the refinement layers</title>
+<desc id="d">One 16-bit sample drawn as bits 15 to 0. In a loud block (shift 6) the 8-bit mantissa covers bits 13 to 6, layers 0, 1 and 2 add bits 5 to 0, giving 4269. In a quiet block (shift 0) the mantissa covers bits 7 to 0 and is the whole sample.</desc>
+<g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#5B6573" text-anchor="middle">
+<rect x="1" y="1" width="718" height="320" rx="14" fill="#F7F8FA" stroke="#D5DAE1" stroke-width="2"/>
+<text x="623" y="54" font-size="11">0</text>
+<text x="593" y="54" font-size="11">1</text>
+<text x="563" y="54" font-size="11">2</text>
+<text x="533" y="54" font-size="11">3</text>
+<text x="503" y="54" font-size="11">4</text>
+<text x="473" y="54" font-size="11">5</text>
+<text x="443" y="54" font-size="11">6</text>
+<text x="413" y="54" font-size="11">7</text>
+<text x="383" y="54" font-size="11">8</text>
+<text x="353" y="54" font-size="11">9</text>
+<text x="323" y="54" font-size="11">10</text>
+<text x="293" y="54" font-size="11">11</text>
+<text x="263" y="54" font-size="11">12</text>
+<text x="233" y="54" font-size="11">13</text>
+<text x="203" y="54" font-size="11">14</text>
+<text x="173" y="54" font-size="11">15</text>
+<text x="150" y="54" font-size="11" text-anchor="end">bit</text>
+<text x="20" y="79" font-size="14" font-weight="700" fill="#2B3440" text-anchor="start">Loud block</text>
+<text x="20" y="95" text-anchor="start">shift s = 6</text>
+<rect x="158" y="64" width="30" height="34" fill="#ECEFF3" stroke="#8C96A3"/>
+<text x="173" y="86" font-size="14" fill="#9AA3AE">0</text>
+<rect x="188" y="64" width="30" height="34" fill="#ECEFF3" stroke="#8C96A3"/>
+<text x="203" y="86" font-size="14" fill="#9AA3AE">0</text>
+<rect x="218" y="64" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="233" y="86" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="248" y="64" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="263" y="86" font-size="14" font-weight="700" fill="#2B3440">1</text>
+<rect x="278" y="64" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="293" y="86" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="308" y="64" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="323" y="86" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="338" y="64" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="353" y="86" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="368" y="64" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="383" y="86" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="398" y="64" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="413" y="86" font-size="14" font-weight="700" fill="#2B3440">1</text>
+<rect x="428" y="64" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="443" y="86" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="458" y="64" width="30" height="34" fill="#E3F2EE" stroke="#8C96A3"/>
+<text x="473" y="86" font-size="14" font-weight="700" fill="#13866F">1</text>
+<rect x="488" y="64" width="30" height="34" fill="#E3F2EE" stroke="#8C96A3"/>
+<text x="503" y="86" font-size="14" font-weight="700" fill="#13866F">0</text>
+<rect x="518" y="64" width="30" height="34" fill="#E3F2EE" stroke="#8C96A3"/>
+<text x="533" y="86" font-size="14" font-weight="700" fill="#13866F">1</text>
+<rect x="548" y="64" width="30" height="34" fill="#E3F2EE" stroke="#8C96A3"/>
+<text x="563" y="86" font-size="14" font-weight="700" fill="#13866F">1</text>
+<rect x="578" y="64" width="30" height="34" fill="#FBEBD5" stroke="#8C96A3"/>
+<text x="593" y="86" font-size="14" font-weight="700" fill="#A35F00">0</text>
+<rect x="608" y="64" width="30" height="34" fill="#FBEBD5" stroke="#8C96A3"/>
+<text x="623" y="86" font-size="14" font-weight="700" fill="#A35F00">1</text>
+<rect x="158" y="64" width="60" height="34" fill="none" stroke="#3A4452" stroke-width="2"/>
+<path d="M161,106 V111 H215 V106" fill="none" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="188" y="127" font-weight="700" fill="#9AA3AE">sign</text>
+<rect x="218" y="64" width="240" height="34" fill="none" stroke="#3A4452" stroke-width="2"/>
+<path d="M221,106 V111 H455 V106" fill="none" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="338" y="127" font-weight="700" fill="#2B3440">mantissa m = 66</text>
+<text x="338" y="143">66 x 64 = 4224</text>
+<rect x="458" y="64" width="60" height="34" fill="none" stroke="#3A4452" stroke-width="2"/>
+<path d="M461,106 V111 H515 V106" fill="none" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="488" y="127" font-weight="700" fill="#13866F">layer 0</text>
+<text x="488" y="143">+32</text>
+<rect x="518" y="64" width="60" height="34" fill="none" stroke="#3A4452" stroke-width="2"/>
+<path d="M521,106 V111 H575 V106" fill="none" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="548" y="127" font-weight="700" fill="#13866F">layer 1</text>
+<text x="548" y="143">+12</text>
+<rect x="578" y="64" width="60" height="34" fill="none" stroke="#3A4452" stroke-width="2"/>
+<path d="M581,106 V111 H635 V106" fill="none" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="608" y="127" font-weight="700" fill="#A35F00">layer 2</text>
+<text x="608" y="143">+1</text>
+<text x="648" y="87" font-size="14" font-weight="700" fill="#2B3440" text-anchor="start">= 4269</text>
+<text x="20" y="191" font-size="14" font-weight="700" fill="#2B3440" text-anchor="start">Quiet block</text>
+<text x="20" y="207" text-anchor="start">shift s = 0</text>
+<rect x="158" y="176" width="30" height="34" fill="#ECEFF3" stroke="#8C96A3"/>
+<text x="173" y="198" font-size="14" fill="#9AA3AE">0</text>
+<rect x="188" y="176" width="30" height="34" fill="#ECEFF3" stroke="#8C96A3"/>
+<text x="203" y="198" font-size="14" fill="#9AA3AE">0</text>
+<rect x="218" y="176" width="30" height="34" fill="#ECEFF3" stroke="#8C96A3"/>
+<text x="233" y="198" font-size="14" fill="#9AA3AE">0</text>
+<rect x="248" y="176" width="30" height="34" fill="#ECEFF3" stroke="#8C96A3"/>
+<text x="263" y="198" font-size="14" fill="#9AA3AE">0</text>
+<rect x="278" y="176" width="30" height="34" fill="#ECEFF3" stroke="#8C96A3"/>
+<text x="293" y="198" font-size="14" fill="#9AA3AE">0</text>
+<rect x="308" y="176" width="30" height="34" fill="#ECEFF3" stroke="#8C96A3"/>
+<text x="323" y="198" font-size="14" fill="#9AA3AE">0</text>
+<rect x="338" y="176" width="30" height="34" fill="#ECEFF3" stroke="#8C96A3"/>
+<text x="353" y="198" font-size="14" fill="#9AA3AE">0</text>
+<rect x="368" y="176" width="30" height="34" fill="#ECEFF3" stroke="#8C96A3"/>
+<text x="383" y="198" font-size="14" fill="#9AA3AE">0</text>
+<rect x="398" y="176" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="413" y="198" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="428" y="176" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="443" y="198" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="458" y="176" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="473" y="198" font-size="14" font-weight="700" fill="#2B3440">1</text>
+<rect x="488" y="176" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="503" y="198" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="518" y="176" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="533" y="198" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="548" y="176" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="563" y="198" font-size="14" font-weight="700" fill="#2B3440">1</text>
+<rect x="578" y="176" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="593" y="198" font-size="14" font-weight="700" fill="#2B3440">0</text>
+<rect x="608" y="176" width="30" height="34" fill="#DCE8F7" stroke="#8C96A3"/>
+<text x="623" y="198" font-size="14" font-weight="700" fill="#2B3440">1</text>
+<rect x="158" y="176" width="240" height="34" fill="none" stroke="#3A4452" stroke-width="2"/>
+<path d="M161,218 V223 H395 V218" fill="none" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="278" y="239" font-weight="700" fill="#9AA3AE">sign extension</text>
+<rect x="398" y="176" width="240" height="34" fill="none" stroke="#3A4452" stroke-width="2"/>
+<path d="M401,218 V223 H635 V218" fill="none" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="518" y="239" font-weight="700" fill="#2B3440">mantissa m = 37</text>
+<text x="518" y="255">the whole sample, no layers</text>
+<text x="648" y="199" font-size="14" font-weight="700" fill="#2B3440" text-anchor="start">= 37</text>
+<text x="360" y="290" font-size="12.5">Each bit of shift slides the 8-bit window by one bit (6 dB). Layers 0 and 1 ride in the same burst;</text>
+<text x="360" y="308" font-size="12.5">layers 2 and 3 come two bursts later. Layer 3 would sit below bit 0 here, so it is not sent.</text>
+</g>
+</svg>

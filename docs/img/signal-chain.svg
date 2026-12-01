@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="t d">
+<title id="t">Open-Ensemble receiver signal chain</title>
+<desc id="d">Antenna at 5.7 GHz into the ESP32-C5 radio; the IQ debug tap leaves the ADC and bypasses the Wi-Fi modem; on-chip radio decoder, frame decode, then an I2S DAC output and a USB serial test path.</desc>
+<rect x="2" y="2" width="996" height="316" rx="16" fill="#F7F8FA" stroke="#D5DAE1" stroke-width="2"/>
+<g fill="none" stroke="#3A4452" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M38,58 L50,76 L62,58 Z M50,76 V92 H104"/></g>
+<g fill="none" stroke="#13866F" stroke-width="2.5" stroke-linecap="round"><path d="M26,56 a14,14 0 0 0 0,20 M18,49 a24,24 0 0 0 0,34"/></g>
+<path d="M114,92 l-9.8,-7 v14 z" fill="#3A4452"/>
+<text x="50" y="122" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B3440" text-anchor="middle">Antenna</text>
+<text x="50" y="139" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="middle">5.7 GHz</text>
+<rect x="100" y="34" width="332" height="240" rx="12" fill="none" stroke="#8C96A3" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="112" y="26" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2B3440" text-anchor="start">ESP32-C5 radio</text>
+<rect x="115" y="58" width="150" height="66" rx="10" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="190" y="86" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B3440" text-anchor="middle">RF front end</text>
+<text x="190" y="104" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="middle">mixer, ADC</text>
+<path d="M265,91 H280" stroke="#A9B1BC" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M290,91 l-7.0,-5 v10 z" fill="#A9B1BC"/>
+<rect x="292" y="58" width="125" height="66" rx="10" fill="#ECEFF3" stroke="#C3C9D1" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="354" y="86" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#9AA3AE" text-anchor="middle">Wi-Fi modem</text>
+<text x="354" y="104" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9AA3AE" text-anchor="middle">(unused)</text>
+<path d="M190,124 V185 H440" fill="none" stroke="#13866F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M453,185 l-11.2,-8 v16 z" fill="#13866F"/>
+<rect x="196" y="148" width="104" height="24" rx="12" fill="#E3F2EE"/>
+<text x="248" y="165" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#13866F" text-anchor="middle">IQ debug tap</text>
+<text x="200" y="210" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="start">MODEM_DIAG to PARLIO to DMA</text>
+<text x="200" y="228" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="start">4-bit I/Q at 8 MS/s</text>
+<rect x="455" y="150" width="160" height="70" rx="10" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="535" y="179" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B3440" text-anchor="middle">Radio decoder</text>
+<text x="535" y="198" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="middle">pi/4-DQPSK, on the chip</text>
+<path d="M615,185 H633" stroke="#3A4452" stroke-width="2"/>
+<path d="M645,185 l-9.8,-7 v14 z" fill="#3A4452"/>
+<rect x="645" y="150" width="160" height="70" rx="10" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="725" y="172" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B3440" text-anchor="middle">Frame decode</text>
+<text x="725" y="190" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="middle">error correction,</text>
+<text x="725" y="206" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="middle">block floating point</text>
+<path d="M805,185 H822 V105 H830" fill="none" stroke="#3A4452" stroke-width="2"/>
+<path d="M840,105 l-9.8,-7 v14 z" fill="#3A4452"/>
+<path d="M822,185 V237 H830" fill="none" stroke="#3A4452" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M840,237 l-9.8,-7 v14 z" fill="#3A4452"/>
+<text x="816" y="262" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="end" font-style="italic">test path</text>
+<rect x="840" y="68" width="148" height="74" rx="10" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<path d="M852,99 h6 l9,-8 v24 l-9,-8 h-6 z" fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round"/>
+<path d="M872,101 a5,5 0 0 1 0,6 M876,96 a11,11 0 0 1 0,16" fill="none" stroke="#13866F" stroke-width="2" stroke-linecap="round"/>
+<text x="886" y="92" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B3440" text-anchor="start">I2S DAC</text>
+<text x="886" y="109" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="start">PCM5102A</text>
+<text x="886" y="125" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="start">42.48 kHz</text>
+<rect x="840" y="200" width="148" height="74" rx="10" fill="#FFFFFF" stroke="#8C96A3" stroke-width="2" stroke-dasharray="5 4"/>
+<g fill="none" stroke="#3A4452" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="852" y="226" width="22" height="14" rx="2"/><path d="M848,244 h30"/></g>
+<text x="886" y="232" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B3440" text-anchor="start">USB serial</text>
+<text x="886" y="250" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6573" text-anchor="start">records to a PC</text>
+<text x="500" y="303" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6573" text-anchor="middle">Everything after the radio is software on the chip.</text>
+</svg>

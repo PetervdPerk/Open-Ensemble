@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img" aria-labelledby="t d">
+<title id="t">Wiring</title>
+<desc id="d">Two panels, one output board each. Left: a Seeed Studio XIAO ESP32-C5, USB-C at the top, right-hand pin row 5V, GND, 3V3, D10, D9, D8, D7, wired to the geediy PCM5102 MK2.0 DAC board: 5V to VCC, GND to GND, D9 to LRCK, D10 to DATA, D8 to BCK. Right: the same XIAO wired to the Adafruit 6513 amplifier board with two MAX98357A and terminals LEFT and RIGHT: 5V to Vin, GND to GND, D8 to BCLK, D9 to LRC, D10 to DIN. One colour per signal; 3V3, D7, the second GND and GAIN stay unconnected.</desc>
+<g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#2B3440">
+<rect x="1" y="1" width="472" height="288" rx="14" fill="#F7F8FA" stroke="#D5DAE1" stroke-width="2"/>
+<path d="M170,80 H230 V93 H290" fill="none" stroke="#C23B2E" stroke-width="3" stroke-linejoin="round"/>
+<path d="M170,106 H230 V119 H290" fill="none" stroke="#2B3440" stroke-width="3" stroke-linejoin="round"/>
+<path d="M170,158 H210 V197 H290" fill="none" stroke="#13866F" stroke-width="3" stroke-linejoin="round"/>
+<path d="M170,184 H250 V171 H290" fill="none" stroke="#A35F00" stroke-width="3" stroke-linejoin="round"/>
+<path d="M170,210 H230 V223 H290" fill="none" stroke="#2F6DB5" stroke-width="3" stroke-linejoin="round"/>
+<rect x="65" y="38" width="50" height="20" rx="6" fill="#ECEFF3" stroke="#3A4452" stroke-width="2"/>
+<rect x="20" y="52" width="150" height="210" rx="12" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="68" y="152" text-anchor="middle" font-weight="700">XIAO</text>
+<text x="68" y="172" text-anchor="middle" font-weight="700">ESP32-C5</text>
+<circle cx="170" cy="80" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="156" y="85" text-anchor="end">5V</text>
+<circle cx="170" cy="106" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="156" y="111" text-anchor="end">GND</text>
+<circle cx="170" cy="132" r="6" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="156" y="137" text-anchor="end" fill="#5B6573">3V3</text>
+<circle cx="170" cy="158" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="156" y="163" text-anchor="end">D10</text>
+<circle cx="170" cy="184" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="156" y="189" text-anchor="end">D9</text>
+<circle cx="170" cy="210" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="156" y="215" text-anchor="end">D8</text>
+<circle cx="170" cy="236" r="6" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="156" y="241" text-anchor="end" fill="#5B6573">D7</text>
+<rect x="290" y="72" width="170" height="172" rx="12" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="375" y="30" text-anchor="middle" font-weight="700">geediy PCM5102</text>
+<text x="375" y="50" text-anchor="middle" font-weight="700">MK2.0</text>
+<circle cx="290" cy="93" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="304" y="98">VCC</text>
+<circle cx="290" cy="119" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="304" y="124">GND</text>
+<circle cx="290" cy="145" r="6" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="304" y="150" fill="#5B6573">GND</text>
+<circle cx="290" cy="171" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="304" y="176">LRCK</text>
+<circle cx="290" cy="197" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="304" y="202">DATA</text>
+<circle cx="290" cy="223" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="304" y="228">BCK</text>
+<rect x="487" y="1" width="472" height="288" rx="14" fill="#F7F8FA" stroke="#D5DAE1" stroke-width="2"/>
+<path d="M656,80 H716 V93 H776" fill="none" stroke="#C23B2E" stroke-width="3" stroke-linejoin="round"/>
+<path d="M656,106 H716 V119 H776" fill="none" stroke="#2B3440" stroke-width="3" stroke-linejoin="round"/>
+<path d="M656,158 H691 V197 H776" fill="none" stroke="#13866F" stroke-width="3" stroke-linejoin="round"/>
+<path d="M656,184 H721 V171 H776" fill="none" stroke="#A35F00" stroke-width="3" stroke-linejoin="round"/>
+<path d="M656,210 H751 V145 H776" fill="none" stroke="#2F6DB5" stroke-width="3" stroke-linejoin="round"/>
+<rect x="551" y="38" width="50" height="20" rx="6" fill="#ECEFF3" stroke="#3A4452" stroke-width="2"/>
+<rect x="506" y="52" width="150" height="210" rx="12" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="554" y="152" text-anchor="middle" font-weight="700">XIAO</text>
+<text x="554" y="172" text-anchor="middle" font-weight="700">ESP32-C5</text>
+<circle cx="656" cy="80" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="642" y="85" text-anchor="end">5V</text>
+<circle cx="656" cy="106" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="642" y="111" text-anchor="end">GND</text>
+<circle cx="656" cy="132" r="6" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="642" y="137" text-anchor="end" fill="#5B6573">3V3</text>
+<circle cx="656" cy="158" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="642" y="163" text-anchor="end">D10</text>
+<circle cx="656" cy="184" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="642" y="189" text-anchor="end">D9</text>
+<circle cx="656" cy="210" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="642" y="215" text-anchor="end">D8</text>
+<circle cx="656" cy="236" r="6" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="642" y="241" text-anchor="end" fill="#5B6573">D7</text>
+<rect x="776" y="72" width="170" height="172" rx="12" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="861" y="30" text-anchor="middle" font-weight="700">Adafruit 6513</text>
+<text x="861" y="50" text-anchor="middle" font-weight="700">(2x MAX98357A)</text>
+<circle cx="776" cy="93" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="790" y="98">Vin</text>
+<circle cx="776" cy="119" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="790" y="124">GND</text>
+<circle cx="776" cy="145" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="790" y="150">BCLK</text>
+<circle cx="776" cy="171" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="790" y="176">LRC</text>
+<circle cx="776" cy="197" r="6" fill="#2B3440" stroke="#3A4452" stroke-width="2"/>
+<text x="790" y="202">DIN</text>
+<circle cx="776" cy="223" r="6" fill="#FFFFFF" stroke="#3A4452" stroke-width="2"/>
+<text x="790" y="228" fill="#5B6573">GAIN</text>
+<rect x="938" y="159" width="16" height="24" rx="4" fill="#ECEFF3" stroke="#3A4452" stroke-width="2"/>
+<text x="928" y="176" text-anchor="end">LEFT</text>
+<rect x="938" y="193" width="16" height="24" rx="4" fill="#ECEFF3" stroke="#3A4452" stroke-width="2"/>
+<text x="928" y="210" text-anchor="end">RIGHT</text>
+</g>
+</svg>

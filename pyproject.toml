@@ -1,0 +1,7 @@
+# Python formatting: ruff format, pinned to ruff 0.17.6 (tests/format.sh)
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.format]
+quote-style = "single"

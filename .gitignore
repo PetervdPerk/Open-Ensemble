@@ -1,0 +1,15 @@
+firmware/build/
+firmware/build-*/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/.cache/
+firmware/managed_components/
+firmware/dependencies.lock
+__pycache__/
+*.pyc
+.pytest_cache/
+*.wav
+*.jsonl
+*.bin
+!tests/testdata/*.bin
+.vscode/

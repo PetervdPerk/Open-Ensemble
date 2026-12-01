@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="t d">
+<title id="t">The channel grid and the two carriers in one channel</title>
+<desc id="d">Top: the band from 5725 to 5875 MHz with the 74 points of the 2 MHz channel grid f = 5727.35 + 2n MHz, the 4 MHz channel width, the range 5773 to 5871 MHz where channels were seen on air shaded, one group's channel pair A 5773 and B 5849 MHz. Bottom: channel A zoomed, centre f, two root-raised-cosine carriers at f - 1 MHz and f + 1 MHz, each 1.5 MHz wide, roll-off about 0.35 to 0.5, each pi/4-DQPSK at 1.5 Msym/s with 2 bits per symbol, 3 Mbit/s raw; the lower carrier takes segments 1, 3, 5 of the burst's row (L0 and L1 when all four streams are sent), the upper segments 2, 4, 6 (U0 and U1); 6 Mbit/s raw per channel, not OFDM.</desc>
+<g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#2B3440">
+<rect x="1" y="1" width="958" height="518" rx="14" fill="#F7F8FA" stroke="#D5DAE1" stroke-width="2"/>
+<text x="20.0" y="34.0" font-size="14" font-weight="700" fill="#2B3440">The band, 5725 to 5875 MHz: channel grid f = 5727.35 + 2n MHz, 74 grid points (n = 0 to 73)</text>
+<rect x="320.8" y="62.0" width="548.8" height="56.0" rx="0" fill="#ECEFF3" stroke="none" stroke-width="0"/>
+<text x="350.8" y="78.0" font-size="12" fill="#5B6573">channels seen on air: 5773 to 5871 MHz</text>
+<path d="M50.0,118 H890.0" fill="none" stroke="#2B3440" stroke-width="1.5"/>
+<path d="M63.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M74.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M85.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M96.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M108.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M119.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M130.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M141.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M152.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M164.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M175.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M186.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M197.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M208.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M220.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M231.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M242.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M253.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M264.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M276.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M287.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M298.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M309.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M320.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M332.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M343.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M354.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M365.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M376.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M388.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M399.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M410.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M421.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M432.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M444.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M455.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M466.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M477.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M488.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M500.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M511.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M522.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M533.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M544.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M556.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M567.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M578.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M589.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M600.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M612.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M623.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M634.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M645.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M656.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M668.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M679.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M690.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M701.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M712.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M724.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M735.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M746.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M757.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M768.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M780.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M791.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M802.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M813.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M824.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M836.0,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M847.2,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M858.4,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M869.6,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M880.8,118 V112" fill="none" stroke="#8C96A3" stroke-width="1"/>
+<path d="M50.0,104 V124" fill="none" stroke="#2B3440" stroke-width="1.5"/>
+<text x="50.0" y="138.0" font-size="12" font-weight="700" fill="#2B3440" text-anchor="middle">5725</text>
+<path d="M890.0,104 V124" fill="none" stroke="#2B3440" stroke-width="1.5"/>
+<text x="890.0" y="138.0" font-size="12" font-weight="700" fill="#2B3440" text-anchor="middle">5875</text>
+<path d="M108.0,108 V102 H119.2 V108" fill="none" stroke="#5B6573" stroke-width="1.2"/>
+<text x="113.6" y="96.0" font-size="12" fill="#5B6573" text-anchor="middle">2 MHz grid step</text>
+<rect x="309.6" y="90.0" width="22.4" height="28.0" rx="2" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<rect x="735.2" y="90.0" width="22.4" height="28.0" rx="2" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<path d="M309.6,86 V80 M332.0,86 V80" fill="none" stroke="#A35F00" stroke-width="1.2"/>
+<text x="303.6" y="86.0" font-size="12" font-weight="700" fill="#A35F00" text-anchor="end">4 MHz</text>
+<text x="320.8" y="138.0" font-size="12" font-weight="700" fill="#A35F00" text-anchor="middle">A 5773</text>
+<text x="746.4" y="138.0" font-size="12" font-weight="700" fill="#A35F00" text-anchor="middle">B 5849</text>
+<rect x="590.0" y="162.0" width="14.0" height="12.0" rx="2" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="610.0" y="172.0" font-size="12" fill="#2B3440">one group's pair A, B: 5773 and 5849 MHz, 76 MHz apart</text>
+<path d="M309.6,142 L280,236 M332.0,142 L680,236" fill="none" stroke="#A35F00" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="20" y="236" width="920" height="270" rx="10" fill="#FFFFFF" stroke="#C3C9D1" stroke-width="1.5"/>
+<text x="36.0" y="260.0" font-size="14" font-weight="700" fill="#2B3440">Channel A zoomed: centre f = 5773.35 MHz, two carriers at f - 1 MHz and f + 1 MHz</text>
+<path d="M260.0,420.0 L261.0,420.0 L262.0,420.0 L263.0,420.0 L264.0,420.0 L265.0,420.0 L266.0,420.0 L267.0,420.0 L268.0,420.0 L269.0,420.0 L270.0,420.0 L271.0,420.0 L272.0,420.0 L273.0,420.0 L274.0,420.0 L275.0,420.0 L276.0,419.9 L277.0,419.7 L278.0,419.4 L279.0,418.9 L280.0,418.3 L281.0,417.5 L282.0,416.6 L283.0,415.6 L284.0,414.4 L285.0,413.2 L286.0,411.8 L287.0,410.3 L288.0,408.6 L289.0,406.9 L290.0,405.1 L291.0,403.1 L292.0,401.1 L293.0,399.0 L294.0,396.8 L295.0,394.5 L296.0,392.2 L297.0,389.7 L298.0,387.3 L299.0,384.8 L300.0,382.2 L301.0,379.6 L302.0,377.0 L303.0,374.3 L304.0,371.7 L305.0,369.0 L306.0,366.3 L307.0,363.7 L308.0,361.0 L309.0,358.4 L310.0,355.8 L311.0,353.2 L312.0,350.7 L313.0,348.3 L314.0,345.8 L315.0,343.5 L316.0,341.2 L317.0,339.0 L318.0,336.9 L319.0,334.9 L320.0,332.9 L321.0,331.1 L322.0,329.4 L323.0,327.7 L324.0,326.2 L325.0,324.8 L326.0,323.6 L327.0,322.4 L328.0,321.4 L329.0,320.5 L330.0,319.7 L331.0,319.1 L332.0,318.6 L333.0,318.3 L334.0,318.1 L335.0,318.0 L336.0,318.0 L337.0,318.0 L338.0,318.0 L339.0,318.0 L340.0,318.0 L341.0,318.0 L342.0,318.0 L343.0,318.0 L344.0,318.0 L345.0,318.0 L346.0,318.0 L347.0,318.0 L348.0,318.0 L349.0,318.0 L350.0,318.0 L351.0,318.0 L352.0,318.0 L353.0,318.0 L354.0,318.0 L355.0,318.0 L356.0,318.0 L357.0,318.0 L358.0,318.0 L359.0,318.0 L360.0,318.0 L361.0,318.0 L362.0,318.0 L363.0,318.0 L364.0,318.0 L365.0,318.0 L366.0,318.0 L367.0,318.0 L368.0,318.0 L369.0,318.0 L370.0,318.0 L371.0,318.0 L372.0,318.0 L373.0,318.0 L374.0,318.0 L375.0,318.0 L376.0,318.0 L377.0,318.0 L378.0,318.0 L379.0,318.0 L380.0,318.0 L381.0,318.0 L382.0,318.0 L383.0,318.0 L384.0,318.0 L385.0,318.0 L386.0,318.0 L387.0,318.0 L388.0,318.0 L389.0,318.0 L390.0,318.0 L391.0,318.0 L392.0,318.0 L393.0,318.0 L394.0,318.0 L395.0,318.0 L396.0,318.0 L397.0,318.0 L398.0,318.0 L399.0,318.0 L400.0,318.0 L401.0,318.0 L402.0,318.0 L403.0,318.0 L404.0,318.0 L405.0,318.0 L406.0,318.0 L407.0,318.0 L408.0,318.0 L409.0,318.0 L410.0,318.0 L411.0,318.0 L412.0,318.0 L413.0,318.0 L414.0,318.0 L415.0,318.0 L416.0,318.0 L417.0,318.0 L418.0,318.0 L419.0,318.0 L420.0,318.0 L421.0,318.0 L422.0,318.0 L423.0,318.0 L424.0,318.0 L425.0,318.0 L426.0,318.1 L427.0,318.3 L428.0,318.6 L429.0,319.1 L430.0,319.7 L431.0,320.5 L432.0,321.4 L433.0,322.4 L434.0,323.6 L435.0,324.8 L436.0,326.2 L437.0,327.7 L438.0,329.4 L439.0,331.1 L440.0,332.9 L441.0,334.9 L442.0,336.9 L443.0,339.0 L444.0,341.2 L445.0,343.5 L446.0,345.8 L447.0,348.3 L448.0,350.7 L449.0,353.2 L450.0,355.8 L451.0,358.4 L452.0,361.0 L453.0,363.7 L454.0,366.3 L455.0,369.0 L456.0,371.7 L457.0,374.3 L458.0,377.0 L459.0,379.6 L460.0,382.2 L461.0,384.8 L462.0,387.3 L463.0,389.7 L464.0,392.2 L465.0,394.5 L466.0,396.8 L467.0,399.0 L468.0,401.1 L469.0,403.1 L470.0,405.1 L471.0,406.9 L472.0,408.6 L473.0,410.3 L474.0,411.8 L475.0,413.2 L476.0,414.4 L477.0,415.6 L478.0,416.6 L479.0,417.5 L480.0,418.3 L481.0,418.9 L482.0,419.4 L483.0,419.7 L484.0,419.9 L485.0,420.0 L486.0,420.0 L487.0,420.0 L488.0,420.0 L489.0,420.0 L490.0,420.0 L491.0,420.0 L492.0,420.0 L493.0,420.0 L494.0,420.0 L495.0,420.0 L496.0,420.0 L497.0,420.0 L498.0,420.0 L499.0,420.0 L500.0,420.0 Z" fill="#FBEBD5" stroke="#A35F00" stroke-width="2"/>
+<path d="M310.0,369.0 H450.0" fill="none" stroke="#A35F00" stroke-width="1.5"/>
+<path d="M305.0,369.0 l7,-4 v8 z M455.0,369.0 l-7,-4 v8 z" fill="#A35F00"/>
+<text x="380.0" y="363.0" font-size="12" font-weight="700" fill="#A35F00" text-anchor="middle">1.5 MHz</text>
+<path d="M460.0,420.0 L461.0,420.0 L462.0,420.0 L463.0,420.0 L464.0,420.0 L465.0,420.0 L466.0,420.0 L467.0,420.0 L468.0,420.0 L469.0,420.0 L470.0,420.0 L471.0,420.0 L472.0,420.0 L473.0,420.0 L474.0,420.0 L475.0,420.0 L476.0,419.9 L477.0,419.7 L478.0,419.4 L479.0,418.9 L480.0,418.3 L481.0,417.5 L482.0,416.6 L483.0,415.6 L484.0,414.4 L485.0,413.2 L486.0,411.8 L487.0,410.3 L488.0,408.6 L489.0,406.9 L490.0,405.1 L491.0,403.1 L492.0,401.1 L493.0,399.0 L494.0,396.8 L495.0,394.5 L496.0,392.2 L497.0,389.7 L498.0,387.3 L499.0,384.8 L500.0,382.2 L501.0,379.6 L502.0,377.0 L503.0,374.3 L504.0,371.7 L505.0,369.0 L506.0,366.3 L507.0,363.7 L508.0,361.0 L509.0,358.4 L510.0,355.8 L511.0,353.2 L512.0,350.7 L513.0,348.3 L514.0,345.8 L515.0,343.5 L516.0,341.2 L517.0,339.0 L518.0,336.9 L519.0,334.9 L520.0,332.9 L521.0,331.1 L522.0,329.4 L523.0,327.7 L524.0,326.2 L525.0,324.8 L526.0,323.6 L527.0,322.4 L528.0,321.4 L529.0,320.5 L530.0,319.7 L531.0,319.1 L532.0,318.6 L533.0,318.3 L534.0,318.1 L535.0,318.0 L536.0,318.0 L537.0,318.0 L538.0,318.0 L539.0,318.0 L540.0,318.0 L541.0,318.0 L542.0,318.0 L543.0,318.0 L544.0,318.0 L545.0,318.0 L546.0,318.0 L547.0,318.0 L548.0,318.0 L549.0,318.0 L550.0,318.0 L551.0,318.0 L552.0,318.0 L553.0,318.0 L554.0,318.0 L555.0,318.0 L556.0,318.0 L557.0,318.0 L558.0,318.0 L559.0,318.0 L560.0,318.0 L561.0,318.0 L562.0,318.0 L563.0,318.0 L564.0,318.0 L565.0,318.0 L566.0,318.0 L567.0,318.0 L568.0,318.0 L569.0,318.0 L570.0,318.0 L571.0,318.0 L572.0,318.0 L573.0,318.0 L574.0,318.0 L575.0,318.0 L576.0,318.0 L577.0,318.0 L578.0,318.0 L579.0,318.0 L580.0,318.0 L581.0,318.0 L582.0,318.0 L583.0,318.0 L584.0,318.0 L585.0,318.0 L586.0,318.0 L587.0,318.0 L588.0,318.0 L589.0,318.0 L590.0,318.0 L591.0,318.0 L592.0,318.0 L593.0,318.0 L594.0,318.0 L595.0,318.0 L596.0,318.0 L597.0,318.0 L598.0,318.0 L599.0,318.0 L600.0,318.0 L601.0,318.0 L602.0,318.0 L603.0,318.0 L604.0,318.0 L605.0,318.0 L606.0,318.0 L607.0,318.0 L608.0,318.0 L609.0,318.0 L610.0,318.0 L611.0,318.0 L612.0,318.0 L613.0,318.0 L614.0,318.0 L615.0,318.0 L616.0,318.0 L617.0,318.0 L618.0,318.0 L619.0,318.0 L620.0,318.0 L621.0,318.0 L622.0,318.0 L623.0,318.0 L624.0,318.0 L625.0,318.0 L626.0,318.1 L627.0,318.3 L628.0,318.6 L629.0,319.1 L630.0,319.7 L631.0,320.5 L632.0,321.4 L633.0,322.4 L634.0,323.6 L635.0,324.8 L636.0,326.2 L637.0,327.7 L638.0,329.4 L639.0,331.1 L640.0,332.9 L641.0,334.9 L642.0,336.9 L643.0,339.0 L644.0,341.2 L645.0,343.5 L646.0,345.8 L647.0,348.3 L648.0,350.7 L649.0,353.2 L650.0,355.8 L651.0,358.4 L652.0,361.0 L653.0,363.7 L654.0,366.3 L655.0,369.0 L656.0,371.7 L657.0,374.3 L658.0,377.0 L659.0,379.6 L660.0,382.2 L661.0,384.8 L662.0,387.3 L663.0,389.7 L664.0,392.2 L665.0,394.5 L666.0,396.8 L667.0,399.0 L668.0,401.1 L669.0,403.1 L670.0,405.1 L671.0,406.9 L672.0,408.6 L673.0,410.3 L674.0,411.8 L675.0,413.2 L676.0,414.4 L677.0,415.6 L678.0,416.6 L679.0,417.5 L680.0,418.3 L681.0,418.9 L682.0,419.4 L683.0,419.7 L684.0,419.9 L685.0,420.0 L686.0,420.0 L687.0,420.0 L688.0,420.0 L689.0,420.0 L690.0,420.0 L691.0,420.0 L692.0,420.0 L693.0,420.0 L694.0,420.0 L695.0,420.0 L696.0,420.0 L697.0,420.0 L698.0,420.0 L699.0,420.0 L700.0,420.0 Z" fill="#FBEBD5" stroke="#A35F00" stroke-width="2"/>
+<path d="M510.0,369.0 H650.0" fill="none" stroke="#A35F00" stroke-width="1.5"/>
+<path d="M505.0,369.0 l7,-4 v8 z M655.0,369.0 l-7,-4 v8 z" fill="#A35F00"/>
+<text x="580.0" y="363.0" font-size="12" font-weight="700" fill="#A35F00" text-anchor="middle">1.5 MHz</text>
+<path d="M180.0,420 H780.0" fill="none" stroke="#2B3440" stroke-width="1.5"/>
+<path d="M280.0,420 V426" fill="none" stroke="#2B3440" stroke-width="1.5"/>
+<text x="280.0" y="440.0" font-size="12" fill="#2B3440" text-anchor="middle">f - 2</text>
+<path d="M380.0,420 V426" fill="none" stroke="#2B3440" stroke-width="1.5"/>
+<text x="380.0" y="440.0" font-size="12" fill="#2B3440" text-anchor="middle">f - 1</text>
+<path d="M480.0,420 V426" fill="none" stroke="#2B3440" stroke-width="1.5"/>
+<text x="480.0" y="440.0" font-size="12" font-weight="700" fill="#2B3440" text-anchor="middle">f</text>
+<path d="M580.0,420 V426" fill="none" stroke="#2B3440" stroke-width="1.5"/>
+<text x="580.0" y="440.0" font-size="12" fill="#2B3440" text-anchor="middle">f + 1</text>
+<path d="M680.0,420 V426" fill="none" stroke="#2B3440" stroke-width="1.5"/>
+<text x="680.0" y="440.0" font-size="12" fill="#2B3440" text-anchor="middle">f + 2</text>
+<text x="780.0" y="440.0" font-size="12" fill="#5B6573" text-anchor="end">MHz</text>
+<path d="M480.0,310 V420" fill="none" stroke="#5B6573" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="480.0" y="284.0" font-size="12" fill="#5B6573" text-anchor="middle">each carrier: root-raised-cosine pulses,</text>
+<text x="480.0" y="299.0" font-size="12" fill="#5B6573" text-anchor="middle">roll-off about 0.35 to 0.5</text>
+<text x="252.0" y="314.0" font-size="13" font-weight="700" fill="#2B3440" text-anchor="end">lower carrier, f - 1 MHz</text>
+<text x="252.0" y="331.0" font-size="12" fill="#2B3440" text-anchor="end">pi/4-DQPSK, 1.5 Msym/s,</text>
+<text x="252.0" y="348.0" font-size="12" fill="#2B3440" text-anchor="end">2 bits per symbol, 3 Mbit/s raw</text>
+<text x="252.0" y="365.0" font-size="12" fill="#5B6573" text-anchor="end">segments 1, 3, 5, ... of the burst's row;</text>
+<text x="252.0" y="382.0" font-size="12" fill="#5B6573" text-anchor="end">with all four streams: L0 and L1</text>
+<text x="708.0" y="314.0" font-size="13" font-weight="700" fill="#2B3440">upper carrier, f + 1 MHz</text>
+<text x="708.0" y="331.0" font-size="12" fill="#2B3440">pi/4-DQPSK, 1.5 Msym/s,</text>
+<text x="708.0" y="348.0" font-size="12" fill="#2B3440">2 bits per symbol, 3 Mbit/s raw</text>
+<text x="708.0" y="365.0" font-size="12" fill="#5B6573">segments 2, 4, 6, ... of the burst's row;</text>
+<text x="708.0" y="382.0" font-size="12" fill="#5B6573">with all four streams: U0 and U1</text>
+<path d="M280.0,450 V458 H680.0 V450" fill="none" stroke="#2B3440" stroke-width="1.5"/>
+<text x="480.0" y="476.0" font-size="13" font-weight="700" fill="#2B3440" text-anchor="middle">one channel, 4 MHz wide: 6 Mbit/s raw per channel; not OFDM</text>
+<text x="480.0" y="494.0" font-size="12" fill="#5B6573" text-anchor="middle">channel centres on 5727.35 + 2n MHz, carriers on 5726.35 + 2n MHz</text>
+</g>
+</svg>

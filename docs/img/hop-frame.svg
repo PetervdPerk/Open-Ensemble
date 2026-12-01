@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="256" viewBox="0 0 940 256" role="img" aria-labelledby="t d">
+<title id="t">One frame of one group</title>
+<desc id="d">Two lanes, channel A and channel B, over a time axis. One frame = 4.520 ms: a bar burst of about 1.9 to 2.2 ms on channel A, then a gap with the speaker replies, 68 us each. The group hops to channel B for the next frame: a bar burst of about 1.9 to 2.2 ms, then the gap with the speaker replies. The frame after that is back on channel A, so one channel carries a burst every 9.04 ms, every two frames.</desc>
+<g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#2B3440">
+<rect x="1" y="1" width="938" height="254" rx="14" fill="#F7F8FA" stroke="#D5DAE1" stroke-width="2"/>
+<text x="20" y="103" font-size="14" font-weight="700">Channel A</text>
+<path d="M112,98 H924" stroke="#C3C9D1" stroke-width="1.5"/>
+<text x="20" y="179" font-size="14" font-weight="700">Channel B</text>
+<path d="M112,174 H924" stroke="#C3C9D1" stroke-width="1.5"/>
+<rect x="112.0" y="80" width="154.0" height="36" rx="3" fill="#FDF5EA" stroke="#A35F00" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="112.0" y="80" width="133.0" height="36" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="120.0" y="95" font-weight="700">bar burst</text>
+<text x="120.0" y="110" font-size="12" fill="#5B6573">about 1.9 to 2.2 ms</text>
+<rect x="270.0" y="80" width="154.4" height="36" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="278.0" y="95" font-weight="700" fill="#13866F">gap: speaker replies</text>
+<text x="278.0" y="110" font-size="12" fill="#5B6573">68 us each</text>
+<rect x="428.4" y="156" width="154.0" height="36" rx="3" fill="#FDF5EA" stroke="#A35F00" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="428.4" y="156" width="133.0" height="36" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="436.4" y="171" font-weight="700">bar burst</text>
+<text x="436.4" y="186" font-size="12" fill="#5B6573">about 1.9 to 2.2 ms</text>
+<rect x="586.4" y="156" width="154.4" height="36" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="594.4" y="171" font-weight="700" fill="#13866F">gap: speaker replies</text>
+<text x="594.4" y="186" font-size="12" fill="#5B6573">68 us each</text>
+<rect x="744.8" y="80" width="154.0" height="36" rx="3" fill="#FDF5EA" stroke="#A35F00" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="744.8" y="80" width="133.0" height="36" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="752.8" y="95" font-weight="700">bar burst</text>
+<text x="752.8" y="110" font-size="12" fill="#5B6573">about 1.9 to 2.2 ms</text>
+<path d="M114.0,68 V58 H426.4 V68" fill="none" stroke="#5B6573" stroke-width="1.5"/>
+<text x="120.0" y="50" font-size="12.5" font-weight="700" fill="#2B3440">one frame = 4.520 ms</text>
+<path d="M430.4,68 V58 H742.8 V68" fill="none" stroke="#5B6573" stroke-width="1.5"/>
+<text x="436.4" y="50" font-size="12.5" font-weight="400" fill="#5B6573">next frame</text>
+<path d="M746.8,68 V58 H922" fill="none" stroke="#5B6573" stroke-width="1.5"/>
+<text x="752.8" y="50" font-size="12.5" font-weight="400" fill="#5B6573">next frame: back to channel A</text>
+<path d="M428.4,119 V154" stroke="#13866F" stroke-width="2"/>
+<path d="M428.4,155 l-5,-9 h10 z" fill="#13866F"/>
+<text x="422.4" y="141" text-anchor="end" font-size="12" font-weight="700" fill="#13866F">hop</text>
+<path d="M744.8,153 V118" stroke="#13866F" stroke-width="2"/>
+<path d="M744.8,117 l-5,9 h10 z" fill="#13866F"/>
+<text x="738.8" y="141" text-anchor="end" font-size="12" font-weight="700" fill="#13866F">hop</text>
+<path d="M112.0,200 V212 H744.8 V200" fill="none" stroke="#5B6573" stroke-width="1.5"/>
+<text x="428.4" y="232" text-anchor="middle" font-size="12.5" fill="#5B6573">from one burst on channel A to the next: two frames, 9.04 ms</text>
+</g>
+</svg>

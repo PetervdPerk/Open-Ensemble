@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Hot loops in IRAM (symbol level, not whole files): no flash cache misses after idle gaps.
+[mapping:open_ensemble_hot]
+archive: libmain.a
+entries:
+    demod:demod_feed (noflash)
+    demod:taps (noflash)
+    demod:atan16 (noflash)
+    demod:turn (noflash)
+    gate:gate_task (noflash)
+    gate:run_blocks (noflash)
+    gate:ring_head (noflash)
+    demod:fir8 (noflash)
+    demod:demod_span (noflash)
+    i2s_out:clk_write (noflash)

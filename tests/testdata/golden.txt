@@ -1,0 +1,860 @@
+iq seq=2291 c0 n=217 pos48=13132 cfo=44448 q=19 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2291 c1 n=217 pos48=13141 cfo=43281 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2292 c0 n=0
+iq seq=2292 c1 n=0
+iq seq=2293 c0 n=0
+iq seq=2293 c1 n=0
+iq seq=2294 c0 n=193 pos48=13117 cfo=45799 q=20 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2294 c1 n=193 pos48=13121 cfo=40443 q=27 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2295 c0 n=217 pos48=13107 cfo=45066 q=18 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2295 c1 n=217 pos48=13110 cfo=44197 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2296 c0 n=0
+iq seq=2296 c1 n=0
+iq seq=2297 c0 n=0
+iq seq=2297 c1 n=0
+iq seq=2298 c0 n=193 pos48=13087 cfo=46623 q=19 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2298 c1 n=193 pos48=13090 cfo=44059 q=36 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2299 c0 n=217 pos48=13078 cfo=46508 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2299 c1 n=217 pos48=13079 cfo=42755 q=28 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2300 c0 n=0
+iq seq=2300 c1 n=0
+iq seq=2301 c0 n=0
+iq seq=2301 c1 n=0
+iq seq=2302 c0 n=193 pos48=13059 cfo=45181 q=29 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2302 c1 n=193 pos48=13060 cfo=43670 q=25 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2303 c0 n=217 pos48=13300 cfo=46028 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2303 c1 n=217 pos48=13308 cfo=43670 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2304 c0 n=0
+iq seq=2304 c1 n=0
+iq seq=2305 c0 n=0
+iq seq=2305 c1 n=0
+iq seq=2306 c0 n=199 pos48=13283 cfo=46028 q=23 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2306 c1 n=199 pos48=13289 cfo=42503 q=35 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2307 c0 n=217 pos48=13273 cfo=45547 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2307 c1 n=217 pos48=13278 cfo=42228 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2308 c0 n=0
+iq seq=2308 c1 n=0
+iq seq=2309 c0 n=0
+iq seq=2309 c1 n=0
+iq seq=2310 c0 n=196 pos48=13257 cfo=46508 q=21 acq=0 hdr=000203d9b8 at=102 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2310 c1 n=196 pos48=13261 cfo=43807 q=30 acq=0 hdr=804003c030 at=102 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2311 c0 n=217 pos48=13246 cfo=43281 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2311 c1 n=217 pos48=13252 cfo=43418 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2312 c0 n=0
+iq seq=2312 c1 n=0
+iq seq=2313 c0 n=0
+iq seq=2313 c1 n=0
+iq seq=2314 c0 n=199 pos48=13231 cfo=46760 q=28 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2314 c1 n=199 pos48=13235 cfo=45547 q=30 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2315 c0 n=217 pos48=13221 cfo=44059 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2315 c1 n=217 pos48=13225 cfo=46989 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2316 c0 n=0
+iq seq=2316 c1 n=0
+iq seq=2317 c0 n=0
+iq seq=2317 c1 n=0
+iq seq=2318 c0 n=196 pos48=13204 cfo=43029 q=31 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2318 c1 n=196 pos48=13209 cfo=45799 q=23 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2319 c0 n=217 pos48=13198 cfo=45547 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2319 c1 n=217 pos48=13198 cfo=44448 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2323 c0 n=217 pos48=13173 cfo=44952 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2323 c1 n=217 pos48=13178 cfo=43807 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2324 c0 n=0
+iq seq=2324 c1 n=0
+iq seq=2325 c0 n=0
+iq seq=2325 c1 n=0
+iq seq=2326 c0 n=196 pos48=13151 cfo=44952 q=20 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2326 c1 n=196 pos48=13156 cfo=44448 q=21 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2327 c0 n=217 pos48=13147 cfo=44815 q=19 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2327 c1 n=217 pos48=13153 cfo=43922 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2329 c0 n=0
+iq seq=2329 c1 n=0
+iq seq=2330 c0 n=193 pos48=13127 cfo=44059 q=18 acq=0 hdr=000203d9b8 at=102 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2330 c1 n=193 pos48=13127 cfo=43167 q=23 acq=0 hdr=804003c030 at=102 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2331 c0 n=217 pos48=13119 cfo=45684 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2331 c1 n=217 pos48=13125 cfo=44700 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2332 c0 n=0
+iq seq=2332 c1 n=0
+iq seq=2333 c0 n=0
+iq seq=2333 c1 n=0
+iq seq=2334 c0 n=196 pos48=13098 cfo=41679 q=26 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2334 c1 n=196 pos48=13102 cfo=40855 q=25 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2335 c0 n=217 pos48=13092 cfo=43922 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2335 c1 n=217 pos48=13094 cfo=43670 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2336 c0 n=0
+iq seq=2336 c1 n=0
+iq seq=2337 c0 n=0
+iq seq=2337 c1 n=0
+iq seq=2338 c0 n=193 pos48=13072 cfo=43922 q=18 acq=0 hdr=000203d9b8 at=102 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2338 c1 n=193 pos48=13074 cfo=43807 q=23 acq=0 hdr=804003c030 at=102 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2339 c0 n=217 pos48=13059 cfo=43922 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2339 c1 n=217 pos48=13064 cfo=42755 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2340 c0 n=0
+iq seq=2340 c1 n=0
+iq seq=2341 c0 n=0
+iq seq=2341 c1 n=0
+iq seq=2342 c0 n=196 pos48=13296 cfo=45684 q=22 acq=0 hdr=000203d9b8 at=104 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2342 c1 n=196 pos48=13302 cfo=44563 q=25 acq=0 hdr=804003c030 at=104 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2343 c0 n=217 pos48=13285 cfo=43670 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2343 c1 n=217 pos48=13289 cfo=44311 q=32 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2344 c0 n=0
+iq seq=2344 c1 n=0
+iq seq=2345 c0 n=0
+iq seq=2345 c1 n=0
+iq seq=2346 c0 n=193 pos48=13271 cfo=43281 q=25 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2346 c1 n=193 pos48=13273 cfo=43167 q=34 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2347 c0 n=220 pos48=13257 cfo=47332 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2347 c1 n=220 pos48=13263 cfo=45799 q=30 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2348 c0 n=0
+iq seq=2348 c1 n=0
+iq seq=2349 c0 n=0
+iq seq=2349 c1 n=0
+iq seq=2350 c0 n=193 pos48=13245 cfo=45547 q=26 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2350 c1 n=193 pos48=13246 cfo=44563 q=33 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2351 c0 n=220 pos48=13231 cfo=46394 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2351 c1 n=220 pos48=13236 cfo=42892 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2352 c0 n=0
+iq seq=2352 c1 n=0
+iq seq=2353 c0 n=0
+iq seq=2353 c1 n=0
+iq seq=2356 c0 n=0
+iq seq=2356 c1 n=0
+iq seq=2357 c0 n=0
+iq seq=2357 c1 n=0
+iq seq=2358 c0 n=193 pos48=13192 cfo=42892 q=22 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2358 c1 n=193 pos48=13195 cfo=42228 q=31 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2359 c0 n=220 pos48=13183 cfo=44448 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2359 c1 n=220 pos48=13187 cfo=43167 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2360 c0 n=0
+iq seq=2360 c1 n=0
+iq seq=2361 c0 n=0
+iq seq=2361 c1 n=0
+iq seq=2363 c0 n=220 pos48=13159 cfo=42228 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2363 c1 n=220 pos48=13164 cfo=43556 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2364 c0 n=0
+iq seq=2364 c1 n=0
+iq seq=2365 c0 n=0
+iq seq=2365 c1 n=0
+iq seq=2366 c0 n=193 pos48=13140 cfo=42503 q=21 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2366 c1 n=193 pos48=13138 cfo=43167 q=25 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2367 c0 n=220 pos48=13131 cfo=46394 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2367 c1 n=220 pos48=13137 cfo=44448 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2368 c0 n=0
+iq seq=2368 c1 n=0
+iq seq=2369 c0 n=0
+iq seq=2369 c1 n=0
+iq seq=2370 c0 n=193 pos48=13111 cfo=44952 q=23 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2370 c1 n=193 pos48=13111 cfo=44059 q=34 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2371 c0 n=220 pos48=13103 cfo=44700 q=18 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2371 c1 n=220 pos48=13109 cfo=45181 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2372 c0 n=0
+iq seq=2372 c1 n=0
+iq seq=2373 c0 n=0
+iq seq=2373 c1 n=0
+iq seq=2374 c0 n=193 pos48=13083 cfo=43922 q=23 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2374 c1 n=193 pos48=13084 cfo=45181 q=31 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2375 c0 n=217 pos48=13074 cfo=43922 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2375 c1 n=217 pos48=13077 cfo=44700 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2376 c0 n=0
+iq seq=2376 c1 n=0
+iq seq=2377 c0 n=0
+iq seq=2377 c1 n=0
+iq seq=2378 c0 n=193 pos48=13311 cfo=43281 q=28 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2378 c1 n=193 pos48=13058 cfo=44700 q=29 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2379 c0 n=220 pos48=13298 cfo=43281 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2379 c1 n=220 pos48=13304 cfo=43556 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2380 c0 n=0
+iq seq=2380 c1 n=0
+iq seq=2381 c0 n=0
+iq seq=2381 c1 n=0
+iq seq=2382 c0 n=193 pos48=13282 cfo=42228 q=30 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2382 c1 n=193 pos48=13286 cfo=43922 q=23 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2383 c0 n=217 pos48=13272 cfo=45318 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2383 c1 n=217 pos48=13273 cfo=44815 q=28 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2384 c0 n=0
+iq seq=2384 c1 n=0
+iq seq=2385 c0 n=0
+iq seq=2385 c1 n=0
+iq seq=2390 c0 n=193 pos48=13230 cfo=45547 q=30 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2390 c1 n=193 pos48=13235 cfo=44563 q=30 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2391 c0 n=217 pos48=13220 cfo=44815 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2391 c1 n=217 pos48=13220 cfo=44311 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2392 c0 n=0
+iq seq=2392 c1 n=0
+iq seq=2393 c0 n=0
+iq seq=2393 c1 n=0
+iq seq=2394 c0 n=193 pos48=13204 cfo=44448 q=27 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2394 c1 n=193 pos48=13207 cfo=43670 q=28 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2395 c0 n=217 pos48=13193 cfo=44197 q=19 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2395 c1 n=217 pos48=13198 cfo=45318 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2396 c0 n=0
+iq seq=2396 c1 n=0
+iq seq=2397 c0 n=0
+iq seq=2397 c1 n=0
+iq seq=2398 c0 n=193 pos48=13179 cfo=45433 q=26 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2398 c1 n=193 pos48=13181 cfo=46028 q=34 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2399 c0 n=217 pos48=13170 cfo=45684 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2399 c1 n=217 pos48=13174 cfo=43167 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2400 c0 n=0
+iq seq=2400 c1 n=0
+iq seq=2401 c0 n=217 pos48=13293 cfo=-149093 q=86 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2401 c1 n=0
+iq seq=2402 c0 n=193 pos48=13154 cfo=45547 q=20 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2402 c1 n=193 pos48=13155 cfo=44815 q=30 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2403 c0 n=217 pos48=13145 cfo=44952 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2403 c1 n=217 pos48=13147 cfo=43922 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2404 c0 n=0
+iq seq=2404 c1 n=0
+iq seq=2405 c0 n=0
+iq seq=2405 c1 n=0
+iq seq=2406 c0 n=193 pos48=13126 cfo=44311 q=25 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2406 c1 n=193 pos48=13129 cfo=43418 q=34 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2407 c0 n=217 pos48=13118 cfo=43922 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2407 c1 n=217 pos48=13123 cfo=44815 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2408 c0 n=0
+iq seq=2408 c1 n=0
+iq seq=2409 c0 n=0
+iq seq=2409 c1 n=0
+iq seq=2410 c0 n=193 pos48=13100 cfo=44448 q=25 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2410 c1 n=193 pos48=13101 cfo=43670 q=39 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2411 c0 n=217 pos48=13087 cfo=44448 q=18 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2411 c1 n=217 pos48=13091 cfo=44197 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2412 c0 n=0
+iq seq=2412 c1 n=0
+iq seq=2413 c0 n=0
+iq seq=2413 c1 n=0
+iq seq=2414 c0 n=193 pos48=13068 cfo=43807 q=26 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2414 c1 n=193 pos48=13072 cfo=43556 q=28 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2415 c0 n=217 pos48=13058 cfo=44952 q=19 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2415 c1 n=217 pos48=13062 cfo=44311 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2416 c0 n=0
+iq seq=2416 c1 n=0
+iq seq=2417 c0 n=0
+iq seq=2417 c1 n=0
+iq seq=2418 c0 n=193 pos48=13295 cfo=44563 q=29 acq=0 hdr=000203d9b8 at=99 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2418 c1 n=193 pos48=13298 cfo=40992 q=30 acq=0 hdr=804003c030 at=99 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2419 c0 n=217 pos48=13282 cfo=43807 q=28 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2419 c1 n=217 pos48=13288 cfo=42892 q=29 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2424 c0 n=0
+iq seq=2424 c1 n=0
+iq seq=2425 c0 n=0
+iq seq=2425 c1 n=0
+iq seq=2426 c0 n=199 pos48=13240 cfo=43670 q=31 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2426 c1 n=199 pos48=13243 cfo=47698 q=33 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2427 c0 n=217 pos48=13230 cfo=46760 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2427 c1 n=217 pos48=13234 cfo=42617 q=33 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2428 c0 n=0
+iq seq=2428 c1 n=0
+iq seq=2429 c0 n=0
+iq seq=2429 c1 n=0
+iq seq=2430 c0 n=196 pos48=13214 cfo=45684 q=20 acq=0 hdr=000203d9b8 at=102 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2430 c1 n=196 pos48=13218 cfo=42228 q=25 acq=0 hdr=804003c030 at=102 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2431 c0 n=217 pos48=13206 cfo=44197 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2431 c1 n=217 pos48=13206 cfo=45547 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2432 c0 n=0
+iq seq=2432 c1 n=0
+iq seq=2433 c0 n=0
+iq seq=2433 c1 n=0
+iq seq=2434 c0 n=196 pos48=13188 cfo=45913 q=25 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2434 c1 n=196 pos48=13190 cfo=44815 q=29 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2435 c0 n=217 pos48=13181 cfo=43556 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2435 c1 n=217 pos48=13184 cfo=44197 q=28 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2436 c0 n=0
+iq seq=2436 c1 n=0
+iq seq=2437 c0 n=0
+iq seq=2437 c1 n=0
+iq seq=2438 c0 n=193 pos48=13162 cfo=44059 q=33 acq=0 hdr=000203d9b8 at=102 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2438 c1 n=193 pos48=13163 cfo=43029 q=24 acq=0 hdr=804003c030 at=102 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2439 c0 n=217 pos48=13157 cfo=42892 q=18 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2439 c1 n=217 pos48=13164 cfo=45066 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2440 c0 n=0
+iq seq=2440 c1 n=0
+iq seq=2441 c0 n=0
+iq seq=2441 c1 n=0
+iq seq=2442 c0 n=196 pos48=13136 cfo=45913 q=29 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2442 c1 n=196 pos48=13138 cfo=46279 q=29 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2443 c0 n=217 pos48=13132 cfo=47332 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2443 c1 n=217 pos48=13134 cfo=44952 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2444 c0 n=0
+iq seq=2444 c1 n=0
+iq seq=2445 c0 n=0
+iq seq=2445 c1 n=0
+iq seq=2446 c0 n=196 pos48=13107 cfo=44448 q=28 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2446 c1 n=196 pos48=13108 cfo=45913 q=28 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2447 c0 n=217 pos48=13099 cfo=45433 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2447 c1 n=217 pos48=13105 cfo=42228 q=28 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2448 c0 n=0
+iq seq=2448 c1 n=0
+iq seq=2449 c0 n=0
+iq seq=2449 c1 n=0
+iq seq=2450 c0 n=193 pos48=13078 cfo=44311 q=19 acq=0 hdr=000203d9b8 at=102 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2450 c1 n=193 pos48=13083 cfo=41679 q=20 acq=0 hdr=804003c030 at=102 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2451 c0 n=217 pos48=13070 cfo=45684 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2451 c1 n=217 pos48=13077 cfo=42617 q=17 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2452 c0 n=0
+iq seq=2452 c1 n=0
+iq seq=2453 c0 n=0
+iq seq=2453 c1 n=0
+iq seq=2457 c0 n=0
+iq seq=2457 c1 n=0
+iq seq=2459 c0 n=220 pos48=13268 cfo=43922 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2459 c1 n=220 pos48=13273 cfo=43922 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2460 c0 n=0
+iq seq=2460 c1 n=0
+iq seq=2461 c0 n=0
+iq seq=2461 c1 n=0
+iq seq=2462 c0 n=193 pos48=13252 cfo=44563 q=28 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2462 c1 n=193 pos48=13255 cfo=43281 q=31 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2463 c0 n=223 pos48=13242 cfo=44448 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2463 c1 n=223 pos48=13243 cfo=43670 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2464 c0 n=0
+iq seq=2464 c1 n=0
+iq seq=2465 c0 n=0
+iq seq=2465 c1 n=0
+iq seq=2466 c0 n=193 pos48=13226 cfo=43670 q=26 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2466 c1 n=193 pos48=13230 cfo=43029 q=32 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2467 c0 n=217 pos48=13218 cfo=44059 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2467 c1 n=217 pos48=13220 cfo=44815 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2468 c0 n=0
+iq seq=2468 c1 n=0
+iq seq=2469 c0 n=0
+iq seq=2469 c1 n=0
+iq seq=2470 c0 n=193 pos48=13200 cfo=43167 q=29 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2470 c1 n=193 pos48=13202 cfo=42366 q=25 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2471 c0 n=220 pos48=13193 cfo=44952 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2471 c1 n=220 pos48=13197 cfo=45181 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2472 c0 n=0
+iq seq=2472 c1 n=0
+iq seq=2473 c0 n=0
+iq seq=2473 c1 n=0
+iq seq=2474 c0 n=193 pos48=13175 cfo=44197 q=31 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2474 c1 n=193 pos48=13178 cfo=43418 q=29 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2475 c0 n=217 pos48=13168 cfo=45433 q=18 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2475 c1 n=217 pos48=13171 cfo=44563 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2476 c0 n=0
+iq seq=2476 c1 n=0
+iq seq=2477 c0 n=0
+iq seq=2477 c1 n=0
+iq seq=2478 c0 n=193 pos48=13147 cfo=44197 q=22 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2478 c1 n=193 pos48=13152 cfo=44815 q=28 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2479 c0 n=220 pos48=13142 cfo=45547 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2479 c1 n=220 pos48=13148 cfo=45433 q=16 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2480 c0 n=0
+iq seq=2480 c1 n=0
+iq seq=2481 c0 n=0
+iq seq=2481 c1 n=0
+iq seq=2482 c0 n=193 pos48=13120 cfo=43670 q=30 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2482 c1 n=193 pos48=13124 cfo=45684 q=36 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2483 c0 n=217 pos48=13114 cfo=44197 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2483 c1 n=217 pos48=13120 cfo=43167 q=17 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2484 c0 n=0
+iq seq=2484 c1 n=0
+iq seq=2485 c0 n=0
+iq seq=2485 c1 n=0
+iq seq=2486 c0 n=193 pos48=13094 cfo=44448 q=23 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2486 c1 n=193 pos48=13096 cfo=43556 q=26 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2487 c0 n=217 pos48=13083 cfo=44700 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2487 c1 n=217 pos48=13092 cfo=42091 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2491 c0 n=220 pos48=13308 cfo=44815 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2491 c1 n=220 pos48=13057 cfo=42892 q=19 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2493 c0 n=0
+iq seq=2493 c1 n=0
+iq seq=2494 c0 n=193 pos48=13294 cfo=46508 q=24 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2494 c1 n=193 pos48=13296 cfo=44311 q=24 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2495 c0 n=217 pos48=13281 cfo=45913 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2495 c1 n=217 pos48=13284 cfo=42892 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2496 c0 n=0
+iq seq=2496 c1 n=0
+iq seq=2497 c0 n=0
+iq seq=2497 c1 n=0
+iq seq=2498 c0 n=193 pos48=13265 cfo=45913 q=30 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2498 c1 n=193 pos48=13268 cfo=42892 q=26 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2499 c0 n=217 pos48=13249 cfo=45318 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2499 c1 n=217 pos48=13257 cfo=45684 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2500 c0 n=0
+iq seq=2500 c1 n=0
+iq seq=2501 c0 n=0
+iq seq=2501 c1 n=0
+iq seq=2502 c0 n=193 pos48=13238 cfo=46028 q=25 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2502 c1 n=193 pos48=13241 cfo=44448 q=33 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2503 c0 n=217 pos48=13227 cfo=44952 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2503 c1 n=217 pos48=13229 cfo=44311 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2504 c0 n=0
+iq seq=2504 c1 n=0
+iq seq=2505 c0 n=0
+iq seq=2505 c1 n=0
+iq seq=2506 c0 n=193 pos48=13212 cfo=46394 q=25 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2506 c1 n=193 pos48=13216 cfo=42091 q=38 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2507 c0 n=217 pos48=13202 cfo=42892 q=28 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2507 c1 n=217 pos48=13206 cfo=44059 q=30 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2508 c0 n=0
+iq seq=2508 c1 n=0
+iq seq=2509 c0 n=0
+iq seq=2509 c1 n=0
+iq seq=2510 c0 n=193 pos48=13188 cfo=44563 q=25 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2510 c1 n=193 pos48=13191 cfo=44059 q=23 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2511 c0 n=217 pos48=13178 cfo=43556 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2511 c1 n=217 pos48=13183 cfo=43670 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2512 c0 n=0
+iq seq=2512 c1 n=0
+iq seq=2513 c0 n=0
+iq seq=2513 c1 n=0
+iq seq=2514 c0 n=193 pos48=13161 cfo=43556 q=20 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2514 c1 n=193 pos48=13165 cfo=45318 q=24 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2515 c0 n=217 pos48=13153 cfo=43556 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2515 c1 n=217 pos48=13157 cfo=43029 q=28 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2516 c0 n=0
+iq seq=2516 c1 n=0
+iq seq=2517 c0 n=0
+iq seq=2517 c1 n=0
+iq seq=2518 c0 n=193 pos48=13135 cfo=43281 q=24 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2518 c1 n=193 pos48=13137 cfo=43281 q=25 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2519 c0 n=217 pos48=13127 cfo=45066 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2519 c1 n=217 pos48=13127 cfo=43670 q=19 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2520 c0 n=0
+iq seq=2520 c1 n=0
+iq seq=2521 c0 n=0
+iq seq=2521 c1 n=0
+iq seq=2525 c0 n=0
+iq seq=2525 c1 n=0
+iq seq=2527 c0 n=217 pos48=13065 cfo=45066 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2527 c1 n=217 pos48=13069 cfo=44700 q=19 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2528 c0 n=0
+iq seq=2528 c1 n=0
+iq seq=2529 c0 n=0
+iq seq=2529 c1 n=0
+iq seq=2530 c0 n=193 pos48=13305 cfo=47218 q=32 acq=0 hdr=000203d9b8 at=99 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2530 c1 n=193 pos48=13310 cfo=43556 q=32 acq=0 hdr=804003c030 at=99 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2531 c0 n=217 pos48=13291 cfo=43029 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2531 c1 n=217 pos48=13296 cfo=43922 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2532 c0 n=0
+iq seq=2532 c1 n=0
+iq seq=2533 c0 n=0
+iq seq=2533 c1 n=0
+iq seq=2534 c0 n=199 pos48=13276 cfo=43167 q=32 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2534 c1 n=199 pos48=13280 cfo=43922 q=26 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2535 c0 n=217 pos48=13263 cfo=43922 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2535 c1 n=217 pos48=13268 cfo=45318 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2536 c0 n=0
+iq seq=2536 c1 n=0
+iq seq=2537 c0 n=0
+iq seq=2537 c1 n=0
+iq seq=2538 c0 n=199 pos48=13247 cfo=48545 q=27 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2538 c1 n=199 pos48=13251 cfo=43281 q=35 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2539 c0 n=217 pos48=13240 cfo=45181 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2539 c1 n=217 pos48=13241 cfo=44059 q=28 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2540 c0 n=0
+iq seq=2540 c1 n=0
+iq seq=2541 c0 n=0
+iq seq=2541 c1 n=0
+iq seq=2542 c0 n=196 pos48=13223 cfo=46279 q=28 acq=0 hdr=000203d9b8 at=102 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2542 c1 n=196 pos48=13228 cfo=40580 q=23 acq=0 hdr=804003c030 at=102 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2543 c0 n=217 pos48=13214 cfo=45433 q=19 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2543 c1 n=217 pos48=13215 cfo=44952 q=31 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2544 c0 n=0
+iq seq=2544 c1 n=0
+iq seq=2545 c0 n=0
+iq seq=2545 c1 n=0
+iq seq=2546 c0 n=196 pos48=13197 cfo=43922 q=29 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2546 c1 n=196 pos48=13198 cfo=47813 q=25 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2547 c0 n=217 pos48=13190 cfo=45318 q=16 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2547 c1 n=217 pos48=13192 cfo=43556 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2548 c0 n=0
+iq seq=2548 c1 n=0
+iq seq=2549 c0 n=0
+iq seq=2549 c1 n=0
+iq seq=2550 c0 n=193 pos48=13172 cfo=44197 q=17 acq=0 hdr=000203d9b8 at=102 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2550 c1 n=193 pos48=13173 cfo=45547 q=22 acq=0 hdr=804003c030 at=102 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2551 c0 n=217 pos48=13162 cfo=44311 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2551 c1 n=217 pos48=13171 cfo=43029 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2552 c0 n=0
+iq seq=2552 c1 n=0
+iq seq=2553 c0 n=0
+iq seq=2553 c1 n=0
+iq seq=2554 c0 n=196 pos48=13142 cfo=44197 q=22 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2554 c1 n=196 pos48=13147 cfo=45181 q=28 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2560 c0 n=0
+iq seq=2560 c1 n=0
+iq seq=2561 c0 n=0
+iq seq=2561 c1 n=0
+iq seq=2562 c0 n=196 pos48=13091 cfo=45181 q=27 acq=0 hdr=000203d9b8 at=105 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2562 c1 n=196 pos48=13092 cfo=43556 q=22 acq=0 hdr=804003c030 at=105 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2563 c0 n=217 pos48=13080 cfo=44563 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2563 c1 n=217 pos48=13082 cfo=42617 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2564 c0 n=0
+iq seq=2564 c1 n=0
+iq seq=2565 c0 n=0
+iq seq=2565 c1 n=0
+iq seq=2566 c0 n=193 pos48=13061 cfo=43167 q=28 acq=0 hdr=000203d9b8 at=102 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2566 c1 n=193 pos48=13065 cfo=43670 q=32 acq=0 hdr=804003c030 at=102 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2567 c0 n=217 pos48=13305 cfo=46028 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2567 c1 n=217 pos48=13311 cfo=42366 q=30 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2568 c0 n=0
+iq seq=2568 c1 n=0
+iq seq=2569 c0 n=0
+iq seq=2569 c1 n=0
+iq seq=2571 c0 n=217 pos48=13274 cfo=45433 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2571 c1 n=217 pos48=13279 cfo=42228 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2572 c0 n=0
+iq seq=2572 c1 n=0
+iq seq=2573 c0 n=0
+iq seq=2573 c1 n=0
+iq seq=2574 c0 n=193 pos48=13259 cfo=40718 q=29 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2574 c1 n=193 pos48=13263 cfo=42755 q=24 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2575 c0 n=220 pos48=13248 cfo=44815 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2575 c1 n=220 pos48=13251 cfo=43922 q=29 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2576 c0 n=0
+iq seq=2576 c1 n=0
+iq seq=2577 c0 n=0
+iq seq=2577 c1 n=0
+iq seq=2578 c0 n=193 pos48=13235 cfo=44448 q=21 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2578 c1 n=193 pos48=13239 cfo=43670 q=29 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2579 c0 n=220 pos48=13223 cfo=45066 q=19 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2579 c1 n=220 pos48=13230 cfo=42892 q=16 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2580 c0 n=0
+iq seq=2580 c1 n=0
+iq seq=2581 c0 n=0
+iq seq=2581 c1 n=0
+iq seq=2582 c0 n=193 pos48=13207 cfo=44448 q=24 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2582 c1 n=193 pos48=13211 cfo=45181 q=24 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2583 c0 n=220 pos48=13199 cfo=45684 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2583 c1 n=220 pos48=13203 cfo=40992 q=17 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2584 c0 n=0
+iq seq=2584 c1 n=0
+iq seq=2585 c0 n=0
+iq seq=2585 c1 n=0
+iq seq=2586 c0 n=193 pos48=13183 cfo=44952 q=21 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2586 c1 n=193 pos48=13185 cfo=43670 q=33 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2587 c0 n=217 pos48=13178 cfo=45684 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2587 c1 n=217 pos48=13179 cfo=45799 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2588 c0 n=0
+iq seq=2588 c1 n=0
+iq seq=2589 c0 n=0
+iq seq=2589 c1 n=0
+iq seq=2590 c0 n=193 pos48=13155 cfo=42755 q=23 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2590 c1 n=193 pos48=13157 cfo=42503 q=27 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2593 c0 n=0
+iq seq=2593 c1 n=0
+iq seq=2594 c0 n=193 pos48=13131 cfo=46989 q=28 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2594 c1 n=193 pos48=13132 cfo=45547 q=21 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2595 c0 n=217 pos48=13126 cfo=42755 q=28 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2595 c1 n=217 pos48=13131 cfo=45547 q=19 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2597 c0 n=0
+iq seq=2597 c1 n=0
+iq seq=2598 c0 n=193 pos48=13102 cfo=43281 q=21 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2598 c1 n=193 pos48=13105 cfo=44815 q=24 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2599 c0 n=220 pos48=13092 cfo=44815 q=24 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2599 c1 n=220 pos48=13099 cfo=44815 q=25 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2600 c0 n=0
+iq seq=2600 c1 n=0
+iq seq=2601 c0 n=0
+iq seq=2601 c1 n=0
+iq seq=2602 c0 n=193 pos48=13075 cfo=44059 q=19 acq=0 hdr=000203d9b8 at=101 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2602 c1 n=193 pos48=13076 cfo=41816 q=27 acq=0 hdr=804003c030 at=101 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2603 c0 n=217 pos48=13065 cfo=45433 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2603 c1 n=217 pos48=13070 cfo=43029 q=23 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2604 c0 n=0
+iq seq=2604 c1 n=0
+iq seq=2605 c0 n=0
+iq seq=2605 c1 n=0
+iq seq=2606 c0 n=193 pos48=13303 cfo=44700 q=26 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8119720f2 fnv=f59c39c5
+iq seq=2606 c1 n=193 pos48=13306 cfo=43670 q=28 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c0300661d1e4 fnv=f59c39c5
+iq seq=2607 c0 n=220 pos48=13289 cfo=43922 q=26 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2607 c1 n=220 pos48=13294 cfo=41954 q=17 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2608 c0 n=0
+iq seq=2608 c1 n=0
+iq seq=2609 c0 n=0
+iq seq=2609 c1 n=0
+iq seq=2610 c0 n=193 pos48=13274 cfo=45433 q=30 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b8260d6e02 fnv=f59c39c5
+iq seq=2610 c1 n=193 pos48=13276 cfo=43670 q=24 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c0301b5fa927 fnv=f59c39c5
+iq seq=2611 c0 n=217 pos48=13260 cfo=44700 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2611 c1 n=217 pos48=13266 cfo=44700 q=18 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2612 c0 n=0
+iq seq=2612 c1 n=0
+iq seq=2613 c0 n=0
+iq seq=2613 c1 n=0
+iq seq=2614 c0 n=193 pos48=13248 cfo=44563 q=26 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2614 c1 n=193 pos48=13250 cfo=43167 q=22 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2615 c0 n=217 pos48=13236 cfo=44311 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2615 c1 n=217 pos48=13238 cfo=43807 q=20 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2616 c0 n=0
+iq seq=2616 c1 n=0
+iq seq=2617 c0 n=0
+iq seq=2617 c1 n=0
+iq seq=2618 c0 n=193 pos48=13221 cfo=46028 q=20 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2618 c1 n=193 pos48=13223 cfo=42091 q=27 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2619 c0 n=217 pos48=13212 cfo=45181 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2619 c1 n=217 pos48=13216 cfo=45433 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2620 c0 n=0
+iq seq=2620 c1 n=0
+iq seq=2621 c0 n=0
+iq seq=2621 c1 n=0
+iq seq=2622 c0 n=193 pos48=13196 cfo=44815 q=25 acq=0 hdr=000203d9b8 at=100 pcm nseg=0 seg=00000000 present=0 hdr=000203d9b830d39b23 fnv=f59c39c5
+iq seq=2622 c1 n=193 pos48=13199 cfo=44700 q=31 acq=0 hdr=804003c030 at=100 pcm nseg=0 seg=00000000 present=0 hdr=804003c03024c5e0bb fnv=f59c39c5
+iq seq=2623 c0 n=217 pos48=13186 cfo=45433 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2623 c1 n=217 pos48=13190 cfo=44197 q=21 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2627 c0 n=217 pos48=13161 cfo=45318 q=22 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2627 c1 n=217 pos48=13165 cfo=44448 q=27 acq=-1 hdr=0000000000 at=-1 pcm=-
+iq seq=2628 c0 n=0
+iq seq=2628 c1 n=0
+iq seq=2629 c0 n=0
+iq seq=2629 c1 n=0
+sym seq=4000 mhz=5801 n=1325 acq=1 hdr=000203d9b4 at=96 pcm nseg=5 seg=00000155 present=1 hdr=000203d9b492371d61 fnv=7c22c585
+sym seq=4001 mhz=5801 n=1325 acq=1 hdr=804003c030 at=96 pcm nseg=5 seg=00000155 present=2 hdr=804003c0309dd0c8d7 fnv=cb6c0fb6
+sym seq=4002 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=77a1fd42
+sym seq=4003 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=b924b290
+sym seq=4004 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=ebbcf670
+sym seq=4005 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=c104a998
+sym seq=4006 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=59e23005
+sym seq=4007 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=17d6ebb3
+sym seq=4008 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=b5c3fb7e
+sym seq=4009 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=954edf76
+sym seq=4010 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=f650f2d8
+sym seq=4011 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=df31a1b8
+sym seq=4012 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=37bc1b9f
+sym seq=4013 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=7a9008ef
+sym seq=4014 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=e6d16d52
+sym seq=4015 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=6a1e54bd
+sym seq=4016 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=76f4d624
+sym seq=4017 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=efcb1302
+sym seq=4018 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=15051ef2
+sym seq=4019 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=f60b4a34
+sym seq=4020 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=61bbae84
+sym seq=4021 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000595 present=2 hdr=804003c030fdc216c3 fnv=964ce2b8
+sym seq=4022 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=036b4cee
+sym seq=4023 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=16af71c0
+sym seq=4024 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=2118c784
+sym seq=4025 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=82b3c346
+sym seq=4026 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=92671de4
+sym seq=4027 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=589aabf4
+sym seq=4028 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=86f20d24
+sym seq=4029 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=42182461
+sym seq=4030 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=4ce4529e
+sym seq=4031 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=b7c4711b
+sym seq=4032 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=190a71f4
+sym seq=4033 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=bb97a388
+sym seq=4034 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=d258e527
+sym seq=4035 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=a795ed18
+sym seq=4036 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=d5e0c9d4
+sym seq=4037 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=ad958958
+sym seq=4038 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=cad4f8d5
+sym seq=4039 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=baa36e99
+sym seq=4040 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000565 present=1 hdr=000203d9b40a419ba1 fnv=3734493b
+sym seq=4041 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=e7d2dc8d
+sym seq=4042 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=4a9e7cfc
+sym seq=4043 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=afb9f375
+sym seq=4044 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=3827c98e
+sym seq=4045 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=25e42eec
+sym seq=4046 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=8200ad07
+sym seq=4047 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=d5a37522
+sym seq=4048 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=ed2cd7e1
+sym seq=4049 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=f7de891e
+sym seq=4050 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=ab1ccba2
+sym seq=4051 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=5fc5ede9
+sym seq=4052 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=984009c1
+sym seq=4053 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=49fbd284
+sym seq=4054 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=713f20e8
+sym seq=4055 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=626bfe76
+sym seq=4056 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=c57c5392
+sym seq=4057 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=27ea1146
+sym seq=4058 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=1d6838e3
+sym seq=4059 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=115adca2
+sym seq=4060 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=c507e855
+sym seq=4061 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001551 present=2 hdr=804003c030d664714c fnv=3ff61adc
+sym seq=4062 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=8a421314
+sym seq=4063 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=0a6bf534
+sym seq=4064 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=60722f9d
+sym seq=4065 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=59cb4bcc
+sym seq=4066 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=d2e1c044
+sym seq=4067 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=6e86b4b0
+sym seq=4068 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=5dbea979
+sym seq=4069 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=26146374
+sym seq=4070 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=342c9b46
+sym seq=4071 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=46eff845
+sym seq=4072 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=b3c7e090
+sym seq=4073 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=2ee15e34
+sym seq=4074 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=b7a6f8c9
+sym seq=4075 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=2bb0e782
+sym seq=4076 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=0e08b18c
+sym seq=4077 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=76d6b6f7
+sym seq=4078 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=63beb600
+sym seq=4079 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=ff068f1e
+sym seq=4080 mhz=5801 n=1097 acq=1 hdr=000203d9b4 at=96 pcm nseg=4 seg=00000055 present=1 hdr=000203d9b4b39ac4e0 fnv=c89520ab
+sym seq=4081 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=3b0dd8de
+sym seq=4082 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=af58834f
+sym seq=4083 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=3f5fb423
+sym seq=4084 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=434f3848
+sym seq=4085 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=8cdd40ca
+sym seq=4086 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=ebd94361
+sym seq=4087 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=1afab6a4
+sym seq=4088 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=f92fd06e
+sym seq=4089 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=c2db7c74
+sym seq=4090 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=53c2179c
+sym seq=4091 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=e2095ecb
+sym seq=4092 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=7664227a
+sym seq=4093 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=bdb0a2e4
+sym seq=4094 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=3c734080
+sym seq=4095 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=64146283
+sym seq=4096 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=537e5d2b
+sym seq=4097 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=a6b5080e
+sym seq=4098 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=60c116af
+sym seq=4099 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=1d179e6a
+sym seq=4100 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b42a419ba1 fnv=2f51ead8
+sym seq=4101 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=a799c024
+sym seq=4102 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=240697e7
+sym seq=4103 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=73384921
+sym seq=4104 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=413383a6
+sym seq=4105 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=9a801cfb
+sym seq=4106 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=e1c2ed7e
+sym seq=4107 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=4526fb22
+sym seq=4108 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=016ec922
+sym seq=4109 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=f2f18692
+sym seq=4110 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=9add674d
+sym seq=4111 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=a222e995
+sym seq=4112 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=e637e0f4
+sym seq=4113 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=e9872503
+sym seq=4114 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=8b08716e
+sym seq=4115 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=c6a51d5a
+sym seq=4116 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=df79e265
+sym seq=4117 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=5a55bba6
+sym seq=4118 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=a846a41d
+sym seq=4119 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=009e376c
+sym seq=4120 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b42a419ba1 fnv=3a52a707
+sym seq=4121 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fd8216c3 fnv=dfa32452
+sym seq=4122 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=3b77aa46
+sym seq=4123 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=a91717a5
+sym seq=4124 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=ae963885
+sym seq=4125 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=83e045b7
+sym seq=4126 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=d31ad9a5
+sym seq=4127 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=ebabd068
+sym seq=4128 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=dbcad33d
+sym seq=4129 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=c18f2f05
+sym seq=4130 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=40627c15
+sym seq=4131 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=3a7d4a96
+sym seq=4132 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=337a4cbd
+sym seq=4133 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=ddeb231b
+sym seq=4134 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=8f2d1c19
+sym seq=4135 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=b8b91fde
+sym seq=4136 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=352ce63f
+sym seq=4137 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=02e2b9a5
+sym seq=4138 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=8a499b05
+sym seq=4139 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=a9a2c711
+sym seq=4140 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b49398c4e0 fnv=5366cc27
+sym seq=4141 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d624754c fnv=c753e608
+sym seq=4142 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=7a8b85c3
+sym seq=4143 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=8a813b95
+sym seq=4144 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=1718acf7
+sym seq=4145 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=aacfa590
+sym seq=4146 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=7febc9e8
+sym seq=4147 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=6549df1a
+sym seq=4148 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=7960f3bc
+sym seq=4149 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=9c744f70
+sym seq=4150 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=81c97123
+sym seq=4151 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=360fe61b
+sym seq=4152 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=f515f18c
+sym seq=4153 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=e999d106
+sym seq=4154 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=ae9c60dd
+sym seq=4155 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=8adaf6db
+sym seq=4156 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=9ac18b62
+sym seq=4157 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=6dd2f91f
+sym seq=4158 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=bb6900de
+sym seq=4159 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=69699c4e
+sym seq=4160 mhz=5801 n=1781 acq=1 hdr=020203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=020203d9b49398c4c0 fnv=69798af0
+sym seq=4161 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d624754c fnv=acbc0b91
+sym seq=4162 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=908a9836
+sym seq=4163 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=d2508dd2
+sym seq=4164 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=270735f8
+sym seq=4165 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=6fef63d9
+sym seq=4166 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=c0c01305
+sym seq=4167 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=c6475a15
+sym seq=4168 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=4e3566ec
+sym seq=4169 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=d931ce95
+sym seq=4170 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=550ff7d9
+sym seq=4171 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=b144758d
+sym seq=4172 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=12ea4053
+sym seq=4173 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=efc6b1be
+sym seq=4174 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=b09c0b99
+sym seq=4175 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=9fc2b3ea
+sym seq=4176 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=47614596
+sym seq=4177 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=2e952b36
+sym seq=4178 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=b4fc42f1
+sym seq=4179 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=6a4504e3
+sym seq=4180 mhz=5801 n=1443 acq=1 hdr=000203d9b4 at=-14 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=3cb00e35
+sym seq=4181 mhz=5801 n=1443 acq=1 hdr=804003c030 at=-14 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=1307d328
+sym seq=4182 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=fa8ecd3e
+sym seq=4183 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=c17bc26d
+sym seq=4184 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=656bab09
+sym seq=4185 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=d6f0461a
+sym seq=4186 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=e75cebe8
+sym seq=4187 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=2cc20f6c
+sym seq=4188 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=641b616c
+sym seq=4189 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=120fb5cb
+sym seq=4190 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=1c263277
+sym seq=4191 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=9218470a
+sym seq=4192 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=8e285efe
+sym seq=4193 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=520b8bbc
+sym seq=4194 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=babe215d
+sym seq=4195 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=d03ccc12
+sym seq=4196 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=f258e776
+sym seq=4197 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=55bf3137
+sym seq=4198 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=d670decc
+sym seq=4199 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=4cab9647
+sym seq=4200 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=b6152f13
+sym seq=4201 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=20c9e4e6
+sym seq=4202 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=fdc2133a
+sym seq=4203 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=2f095168
+sym seq=4204 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=f5ca6b40
+sym seq=4205 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=9245e2b2
+sym seq=4206 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=0683c5f2
+sym seq=4207 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=690e79e5
+sym seq=4208 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=240fd556
+sym seq=4209 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=19a67657
+sym seq=4210 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=b95471f9
+sym seq=4211 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=7ec65188
+sym seq=4212 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=f2070688
+sym seq=4213 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=fe228889
+sym seq=4214 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=b15fb982
+sym seq=4215 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=06ff162a
+sym seq=4216 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=16d3de75
+sym seq=4217 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=98beb66d
+sym seq=4218 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=f84d5814
+sym seq=4219 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=40cb1bf9
+sym seq=4220 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=30135618
+sym seq=4221 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=30a6f56f
+sym seq=4222 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=32d87a5e
+sym seq=4223 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=00f4703b
+sym seq=4224 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=b1f8c30b
+sym seq=4225 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=48eab21b
+sym seq=4226 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=848b8c16
+sym seq=4227 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=a0a634e8
+sym seq=4228 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=bf3d01ec
+sym seq=4229 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=d884ac67
+sym seq=4230 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=f454bb00
+sym seq=4231 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=094c3214
+sym seq=4232 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=5e8301cf
+sym seq=4233 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=0512a73e
+sym seq=4234 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=bab7e647
+sym seq=4235 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=15b8ea7e
+sym seq=4236 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=77eb3c99
+sym seq=4237 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=ba684213
+sym seq=4238 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=35fe754c
+sym seq=4239 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=c36badea
+sym seq=4240 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=56e381c8
+sym seq=4241 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=f80acd8b
+sym seq=4242 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=73637d07
+sym seq=4243 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=0ebe8f47
+sym seq=4244 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=dcb2b3e0
+sym seq=4245 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=3e1f3ea8
+sym seq=4246 mhz=5809 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=c4f9187a
+sym seq=4247 mhz=5809 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=42763c0f
+sym seq=4248 mhz=5801 n=1553 acq=1 hdr=000203d9b4 at=96 pcm nseg=6 seg=00000555 present=1 hdr=000203d9b40a419ba1 fnv=c14a3cee
+sym seq=4249 mhz=5801 n=1553 acq=1 hdr=804003c030 at=96 pcm nseg=6 seg=00000555 present=2 hdr=804003c030fdc216c3 fnv=8d9c8762
+sym seq=4250 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=96567bc9
+sym seq=4251 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=9f62d1a6
+sym seq=4252 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=fccc5f74
+sym seq=4253 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=21f4e682
+sym seq=4254 mhz=5809 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=8c3bfe3b
+sym seq=4255 mhz=5809 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=4e608056
+sym seq=4256 mhz=5801 n=1781 acq=1 hdr=000203d9b4 at=96 pcm nseg=7 seg=00001555 present=1 hdr=000203d9b4b39ac4e0 fnv=5fc15596
+sym seq=4257 mhz=5801 n=1781 acq=1 hdr=804003c030 at=96 pcm nseg=7 seg=00001555 present=2 hdr=804003c030d664714c fnv=9f82a92c
+sym seq=4258 mhz=5809 n=2009 acq=1 hdr=000203d9b5 at=96 pcm nseg=8 seg=00005555 present=1 hdr=000203d9b51275575a fnv=dccd8dac
+sym seq=4259 mhz=5809 n=2009 acq=1 hdr=804003c030 at=96 pcm nseg=8 seg=00005555 present=2 hdr=804003c03005a710bb fnv=ec0dbb58
