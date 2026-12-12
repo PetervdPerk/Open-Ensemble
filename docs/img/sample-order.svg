@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="428" viewBox="0 0 940 428" role="img" aria-labelledby="t d">
+<title id="t">Sample order of one stream</title>
+<desc id="d">Top: the first 16 of a frame's 192 samples of one stream, numbered 0 to 15 and coloured by phase group. Middle: the four segments of 48 samples; segment p holds samples 4i + (0, 2, 1, 3)[p]: p = 0 has 0, 4, 8, 12 up to 188, p = 1 has 2, 6, 10, 14 up to 190, p = 2 has 1, 5, 9, 13 up to 189, p = 3 has 3, 7, 11, 15 up to 191. Bottom: segment p = 1 lost; the stream then misses every fourth sample, 2, 6, 10, 14, each interpolated from the samples either side.</desc>
+<g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#2B3440">
+<rect x="1" y="1" width="938" height="426" rx="14" fill="#F7F8FA" stroke="#D5DAE1" stroke-width="2"/>
+<text x="20" y="32" font-size="14" font-weight="700">One stream, one frame: samples 0 to 15 of 192, coloured by phase group</text>
+<rect x="20" y="44" width="46" height="34" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="43.0" y="65.5" text-anchor="middle" font-weight="700" fill="#0E6B58">0</text>
+<rect x="70" y="44" width="46" height="34" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="93.0" y="65.5" text-anchor="middle" font-weight="700" fill="#245A96">1</text>
+<rect x="120" y="44" width="46" height="34" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="143.0" y="65.5" text-anchor="middle" font-weight="700" fill="#8A5000">2</text>
+<rect x="170" y="44" width="46" height="34" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="193.0" y="65.5" text-anchor="middle" font-weight="700" fill="#65408A">3</text>
+<rect x="220" y="44" width="46" height="34" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="243.0" y="65.5" text-anchor="middle" font-weight="700" fill="#0E6B58">4</text>
+<rect x="270" y="44" width="46" height="34" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="293.0" y="65.5" text-anchor="middle" font-weight="700" fill="#245A96">5</text>
+<rect x="320" y="44" width="46" height="34" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="343.0" y="65.5" text-anchor="middle" font-weight="700" fill="#8A5000">6</text>
+<rect x="370" y="44" width="46" height="34" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="393.0" y="65.5" text-anchor="middle" font-weight="700" fill="#65408A">7</text>
+<rect x="420" y="44" width="46" height="34" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="443.0" y="65.5" text-anchor="middle" font-weight="700" fill="#0E6B58">8</text>
+<rect x="470" y="44" width="46" height="34" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="493.0" y="65.5" text-anchor="middle" font-weight="700" fill="#245A96">9</text>
+<rect x="520" y="44" width="46" height="34" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="543.0" y="65.5" text-anchor="middle" font-weight="700" fill="#8A5000">10</text>
+<rect x="570" y="44" width="46" height="34" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="593.0" y="65.5" text-anchor="middle" font-weight="700" fill="#65408A">11</text>
+<rect x="620" y="44" width="46" height="34" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="643.0" y="65.5" text-anchor="middle" font-weight="700" fill="#0E6B58">12</text>
+<rect x="670" y="44" width="46" height="34" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="693.0" y="65.5" text-anchor="middle" font-weight="700" fill="#245A96">13</text>
+<rect x="720" y="44" width="46" height="34" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="743.0" y="65.5" text-anchor="middle" font-weight="700" fill="#8A5000">14</text>
+<rect x="770" y="44" width="46" height="34" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="793.0" y="65.5" text-anchor="middle" font-weight="700" fill="#65408A">15</text>
+<text x="826" y="65.5" fill="#5B6573">... 191</text>
+<text x="20" y="118" font-size="14" font-weight="700">Four segments of 48 samples: segment p holds samples 4i + (0, 2, 1, 3)[p]</text>
+<rect x="20" y="130" width="220" height="80" rx="8" fill="#FFFFFF" stroke="#13866F" stroke-width="2"/>
+<text x="30" y="152" font-weight="700" fill="#0E6B58">p = 0: samples 4i</text>
+<rect x="30" y="164" width="32" height="30" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="46.0" y="183.5" text-anchor="middle" font-weight="700" fill="#0E6B58">0</text>
+<rect x="66" y="164" width="32" height="30" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="82.0" y="183.5" text-anchor="middle" font-weight="700" fill="#0E6B58">4</text>
+<rect x="102" y="164" width="32" height="30" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="118.0" y="183.5" text-anchor="middle" font-weight="700" fill="#0E6B58">8</text>
+<rect x="138" y="164" width="32" height="30" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="154.0" y="183.5" text-anchor="middle" font-weight="700" fill="#0E6B58">12</text>
+<text x="188" y="183.5" text-anchor="middle" fill="#5B6573">...</text>
+<rect x="200" y="164" width="34" height="30" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="217.0" y="183.5" text-anchor="middle" font-weight="700" fill="#0E6B58">188</text>
+<rect x="246" y="130" width="220" height="80" rx="8" fill="#FFFFFF" stroke="#A35F00" stroke-width="2"/>
+<text x="256" y="152" font-weight="700" fill="#8A5000">p = 1: samples 4i + 2</text>
+<rect x="256" y="164" width="32" height="30" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="272.0" y="183.5" text-anchor="middle" font-weight="700" fill="#8A5000">2</text>
+<rect x="292" y="164" width="32" height="30" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="308.0" y="183.5" text-anchor="middle" font-weight="700" fill="#8A5000">6</text>
+<rect x="328" y="164" width="32" height="30" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="344.0" y="183.5" text-anchor="middle" font-weight="700" fill="#8A5000">10</text>
+<rect x="364" y="164" width="32" height="30" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="380.0" y="183.5" text-anchor="middle" font-weight="700" fill="#8A5000">14</text>
+<text x="414" y="183.5" text-anchor="middle" fill="#5B6573">...</text>
+<rect x="426" y="164" width="34" height="30" rx="3" fill="#FBEBD5" stroke="#A35F00" stroke-width="1.5"/>
+<text x="443.0" y="183.5" text-anchor="middle" font-weight="700" fill="#8A5000">190</text>
+<rect x="472" y="130" width="220" height="80" rx="8" fill="#FFFFFF" stroke="#2F6DB5" stroke-width="2"/>
+<text x="482" y="152" font-weight="700" fill="#245A96">p = 2: samples 4i + 1</text>
+<rect x="482" y="164" width="32" height="30" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="498.0" y="183.5" text-anchor="middle" font-weight="700" fill="#245A96">1</text>
+<rect x="518" y="164" width="32" height="30" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="534.0" y="183.5" text-anchor="middle" font-weight="700" fill="#245A96">5</text>
+<rect x="554" y="164" width="32" height="30" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="570.0" y="183.5" text-anchor="middle" font-weight="700" fill="#245A96">9</text>
+<rect x="590" y="164" width="32" height="30" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="606.0" y="183.5" text-anchor="middle" font-weight="700" fill="#245A96">13</text>
+<text x="640" y="183.5" text-anchor="middle" fill="#5B6573">...</text>
+<rect x="652" y="164" width="34" height="30" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="669.0" y="183.5" text-anchor="middle" font-weight="700" fill="#245A96">189</text>
+<rect x="698" y="130" width="220" height="80" rx="8" fill="#FFFFFF" stroke="#7A4FA0" stroke-width="2"/>
+<text x="708" y="152" font-weight="700" fill="#65408A">p = 3: samples 4i + 3</text>
+<rect x="708" y="164" width="32" height="30" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="724.0" y="183.5" text-anchor="middle" font-weight="700" fill="#65408A">3</text>
+<rect x="744" y="164" width="32" height="30" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="760.0" y="183.5" text-anchor="middle" font-weight="700" fill="#65408A">7</text>
+<rect x="780" y="164" width="32" height="30" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="796.0" y="183.5" text-anchor="middle" font-weight="700" fill="#65408A">11</text>
+<rect x="816" y="164" width="32" height="30" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="832.0" y="183.5" text-anchor="middle" font-weight="700" fill="#65408A">15</text>
+<text x="866" y="183.5" text-anchor="middle" fill="#5B6573">...</text>
+<rect x="878" y="164" width="34" height="30" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="895.0" y="183.5" text-anchor="middle" font-weight="700" fill="#65408A">191</text>
+<text x="20" y="250" font-size="14" font-weight="700">Segment p = 1 lost: the stream misses every fourth sample, each interpolated from its neighbours</text>
+<rect x="246" y="258" width="220" height="50" rx="8" fill="#ECEFF3" stroke="#8C96A3" stroke-width="2"/>
+<rect x="256" y="268" width="32" height="30" rx="3" fill="#ECEFF3" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="272.0" y="287.5" text-anchor="middle" font-weight="700" fill="#8C96A3">2</text>
+<rect x="292" y="268" width="32" height="30" rx="3" fill="#ECEFF3" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="308.0" y="287.5" text-anchor="middle" font-weight="700" fill="#8C96A3">6</text>
+<rect x="328" y="268" width="32" height="30" rx="3" fill="#ECEFF3" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="344.0" y="287.5" text-anchor="middle" font-weight="700" fill="#8C96A3">10</text>
+<rect x="364" y="268" width="32" height="30" rx="3" fill="#ECEFF3" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="380.0" y="287.5" text-anchor="middle" font-weight="700" fill="#8C96A3">14</text>
+<text x="414" y="287.5" text-anchor="middle" fill="#8C96A3">...</text>
+<rect x="426" y="268" width="34" height="30" rx="3" fill="#ECEFF3" stroke="#8C96A3" stroke-width="1.5"/>
+<text x="443.0" y="287.5" text-anchor="middle" font-weight="700" fill="#8C96A3">190</text>
+<path d="M250,262 L462,304 M250,304 L462,262" stroke="#5B6573" stroke-width="2"/>
+<text x="482" y="281" font-weight="700">segment p = 1 lost</text>
+<text x="482" y="297" font-size="12" fill="#5B6573">segments p = 0, 2 and 3 arrive</text>
+<rect x="20" y="326" width="46" height="34" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="43.0" y="347.5" text-anchor="middle" font-weight="700" fill="#0E6B58">0</text>
+<rect x="70" y="326" width="46" height="34" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="93.0" y="347.5" text-anchor="middle" font-weight="700" fill="#245A96">1</text>
+<rect x="120" y="326" width="46" height="34" rx="3" fill="#FFFFFF" stroke="#8C96A3" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="143" y="347.5" text-anchor="middle" font-weight="700" fill="#8C96A3">2</text>
+<text x="143" y="376" text-anchor="middle" font-size="12" fill="#5B6573">interp.</text>
+<rect x="170" y="326" width="46" height="34" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="193.0" y="347.5" text-anchor="middle" font-weight="700" fill="#65408A">3</text>
+<rect x="220" y="326" width="46" height="34" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="243.0" y="347.5" text-anchor="middle" font-weight="700" fill="#0E6B58">4</text>
+<rect x="270" y="326" width="46" height="34" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="293.0" y="347.5" text-anchor="middle" font-weight="700" fill="#245A96">5</text>
+<rect x="320" y="326" width="46" height="34" rx="3" fill="#FFFFFF" stroke="#8C96A3" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="343" y="347.5" text-anchor="middle" font-weight="700" fill="#8C96A3">6</text>
+<text x="343" y="376" text-anchor="middle" font-size="12" fill="#5B6573">interp.</text>
+<rect x="370" y="326" width="46" height="34" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="393.0" y="347.5" text-anchor="middle" font-weight="700" fill="#65408A">7</text>
+<rect x="420" y="326" width="46" height="34" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="443.0" y="347.5" text-anchor="middle" font-weight="700" fill="#0E6B58">8</text>
+<rect x="470" y="326" width="46" height="34" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="493.0" y="347.5" text-anchor="middle" font-weight="700" fill="#245A96">9</text>
+<rect x="520" y="326" width="46" height="34" rx="3" fill="#FFFFFF" stroke="#8C96A3" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="543" y="347.5" text-anchor="middle" font-weight="700" fill="#8C96A3">10</text>
+<text x="543" y="376" text-anchor="middle" font-size="12" fill="#5B6573">interp.</text>
+<rect x="570" y="326" width="46" height="34" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="593.0" y="347.5" text-anchor="middle" font-weight="700" fill="#65408A">11</text>
+<rect x="620" y="326" width="46" height="34" rx="3" fill="#E3F2EE" stroke="#13866F" stroke-width="1.5"/>
+<text x="643.0" y="347.5" text-anchor="middle" font-weight="700" fill="#0E6B58">12</text>
+<rect x="670" y="326" width="46" height="34" rx="3" fill="#DCE8F7" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="693.0" y="347.5" text-anchor="middle" font-weight="700" fill="#245A96">13</text>
+<rect x="720" y="326" width="46" height="34" rx="3" fill="#FFFFFF" stroke="#8C96A3" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="743" y="347.5" text-anchor="middle" font-weight="700" fill="#8C96A3">14</text>
+<text x="743" y="376" text-anchor="middle" font-size="12" fill="#5B6573">interp.</text>
+<rect x="770" y="326" width="46" height="34" rx="3" fill="#EEE6F6" stroke="#7A4FA0" stroke-width="1.5"/>
+<text x="793.0" y="347.5" text-anchor="middle" font-weight="700" fill="#65408A">15</text>
+<text x="826" y="347.5" fill="#5B6573">... 191</text>
+<rect x="20" y="394" width="22" height="14" rx="3" fill="#FFFFFF" stroke="#8C96A3" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="50" y="405.5" font-size="12" fill="#5B6573">missing sample, interpolated from the samples either side (packet loss concealment)</text>
+</g>
+</svg>

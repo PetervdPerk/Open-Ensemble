@@ -20,6 +20,8 @@ Dark mode (`prefers-color-scheme: dark`): ink `#E6EAEF`, subtitle grey `#A9B1BC`
 
 `hop-frame.svg` (940 x 256): one frame of one group on two lanes, channel A and channel B: the bar burst, the gap with the speaker replies, and the hop to the other channel each 4.520 ms frame; for docs/PROTOCOL.md "Hop pattern and the two groups".
 
+`sample-order.svg` (940 x 428): the first 16 samples of one stream coloured by phase group, the four segments of 48 samples that take every fourth sample (segment p holds 4i + (0, 2, 1, 3)[p]), and segment p = 1 lost, the stream then missing every fourth sample, each interpolated from its neighbours; for docs/PROTOCOL.md "Four streams". Same fonts, stroke widths and colours as the other figures, plus blue and purple for the third and fourth phase group.
+
 `receiver-steps.svg` (960 x 340): the receiver's steps from gain search, stored pair or grid scan, alias check and lock to period measurement, partner sweep and hopping, with the health check each second that stores the pair or starts a repair; for docs/PROTOCOL.md "The receiver's steps".
 
 `signal-chain.svg` (1000 x 320): the receiver signal chain, antenna into the ESP32-C5 radio, the IQ debug tap past the Wi-Fi modem, radio decoder and frame decode on the chip, then the I2S DAC output and a USB serial test path; for README.md "How it works".

@@ -77,6 +77,7 @@ Left and right are physical (1.2 Words used). Every burst names the speaker it i
   | A padding copy that repeats part of the previous frame | a lost segment of the previous frame: the copy is a second chance |
   | Re-sends: a segment a speaker reports missing is sent again one frame later | a lost segment the speaker noticed |
 
+  Where each is described: 4.6 The segment trailer (CRC and BCH, the padding copy and re-sends) and 5.1 Four streams (interleaving).
   Losses at the speakers are rare.
 - **Pairing by button.** Speakers are joined to the bar by a pairing procedure the user starts on the bar and the speakers. The receiver applies no pairing information and only listens.
 - **Channels chosen by the bar.** The bar picks each group's two channels itself, anywhere on the grid, re-plans several times after power-up and sometimes in between; there is no fixed channel table, and in the changes observed no adaptive selection was visible. So a receiver searches the grid for the bar rather than tuning a known channel (6.2 The receiver's steps).
@@ -306,6 +307,8 @@ Every segment ends in a trailer: its last 36 symbols, 72 bits, after the 48 payl
 
 The segment ID and e change from segment to segment; the check bits are computed from the rest. A segment ID names one of the four streams (5.1 Four streams), and for an audio segment also the quarter of the stream's samples it holds, so a receiver needs no fixed position to place a segment. In 53 clean bursts all 1450 segments passed both checks (measured).
 
+A segment ID can also mark a segment that is not current audio but a copy of a segment of the previous frame. The padding copy: whenever the other segments are odd in number, the bar adds one last segment on the upper carrier so that both carriers end equally long, and it repeats the previous frame's L0 segment of phase group 0 (every fourth sample, 5.1 Four streams) unchanged, a second chance for that frame (measured). A re-send: a copy of a segment a speaker reported missing in its reply, sent in the bar's next burst, one frame (4.52 ms) later on the other channel, a retransmission scheme (ARQ, automatic repeat request) (measured). A receiver must not play either as current audio; it may use them to repair the previous frame.
+
 What a receiver does with each segment:
 
 1. **Check** it: verify the CRC-24 and the BCH-36 part; if either fails, correct up to 4 wrong bits with the BCH-36 part and verify again.
@@ -396,6 +399,10 @@ Each group carries four audio streams for one rear speaker. Each driver of the s
 | U1 | upper | the side-firing driver |
 | U0 | upper | the up-firing (height) driver |
 | L1 | lower | left group: the subwoofer feed; right group: the centre channel |
+
+**Sample order.** Each stream has 192 samples per frame, spread over four segments of 48. The segment with phase group p holds samples 4i + (0, 2, 1, 3)[p], i = 0 to 47: p = 0 has samples 0, 4, 8, ..., p = 1 has 2, 6, 10, ..., p = 2 has 1, 5, 9, ... and p = 3 has 3, 7, 11, ... (measured). So a lost segment costs every fourth sample of the stream, not a block of 48, and every fourth sample is easy to interpolate from its neighbours. Spreading neighbouring samples over different segments is interleaving; filling in lost samples from the ones around them is packet loss concealment (PLC).
+
+![The sample order of one stream. Top: the first 16 of a frame's 192 samples, numbered 0 to 15 and coloured by phase group. Middle: the four segments of 48 samples, p = 0 with samples 0, 4, 8, 12, ..., p = 1 with 2, 6, 10, 14, ..., p = 2 with 1, 5, 9, 13, ... and p = 3 with 3, 7, 11, 15, ..., each sample 4i + (0, 2, 1, 3)[p]. Bottom: segment p = 1 lost, and the same 16 samples with every fourth one (2, 6, 10, 14) missing and interpolated from its neighbours](img/sample-order.svg)
 
 ### 5.2 Block floating point
 
