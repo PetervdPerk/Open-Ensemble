@@ -63,7 +63,21 @@ One receiver plays one channel. For more speakers, use more receivers, each set 
 - An I2S output board: a PCM5102A DAC board, which is cheap and works well, or a MAX98357A amplifier board, which drives passive speakers of 4 ohm or more instead of an amplifier. Any I2S DAC with BCK, LRCK and DIN works if you want something better.
 - Five wires and a USB-C cable.
 - For the DAC board, an amplifier, or a passive speaker on a small amplifier board.
-- A Samsung HW-Q990F. Other bars that ship the same rear speaker family (HW-Q990D/C/B, SWA-9500S) may use RSL-SRD too; untested.
+- A Samsung soundbar from the table below.
+
+Soundbars:
+
+| Model | Status | Note |
+|---|---|---|
+| HW-Q990F | Confirmed | The set everything here was measured on |
+| HW-Q930F | Confirmed | Same header constants, codes and audio format; all four streams of its group received, decodes unchanged |
+| HW-Q990D, HW-Q930D | Same rear speaker family, untested | 2024, bundled wireless rear speakers |
+| HW-Q990C | Same rear speaker family, untested | 2023, bundled wireless rear speakers |
+| HW-Q990B, HW-Q930B | Same rear speaker family, untested | 2022, bundled wireless rear speakers |
+| HW-Q990H, HW-Q930H | Same rear speaker family, untested | 2026, bundled wireless rear speakers |
+| HW-Q900F, HW-Q800F, HW-QS700F, HW-Q800D, earlier Q800 and Q900 models | Optional rear kit, untested, may use another link | Take the optional SWA-9500S wireless rear kit |
+
+The link was measured on the F series only. The receiver does not care about the model: it stores the channel pair it finds, so any soundbar that sends the same link works the same way. If yours is not in the table as confirmed, a report helps: open an issue with the model and the setup tool's Header row, or a short recording made as described in [CONTRIBUTING.md](CONTRIBUTING.md), "Reporting a reception or audio bug".
 
 Wiring:
 
@@ -134,7 +148,7 @@ Tool options, and `open_ensemble_play.py` for playing on the PC without the scre
 - **Wi-Fi** on the same 5 GHz channels can cause short dropouts. If that happens, move the router off channels 149 to 173 (channel numbering of IEEE Std 802.11-2020).
 - **Dropouts.** [docs/DIAGNOSIS.md](docs/DIAGNOSIS.md) walks through telling a reception problem from a software one with the PC tools.
 - **Sound quality.** The soundbar sends 16-bit audio in layers, its loudest blocks up to 9 dB over 16-bit full scale; the board's output keeps 12 dB of headroom, so they play unclipped. By default the board plays 12 bits at about 10 ms: the 8-bit base plus layers 0 and 1 from the same burst (about 0.55 ms of CPU a burst), exact in quiet passages (below -24 dBFS) and 60-65 dB below the music in loud ones. The full-layer mode (`hq on|off`, off at boot unless stored with `store`) plays the full 16 bits at about 19 ms on the board's DAC; the difference sits 60-70 dB under the music. It does not change what the PC receives: the PCM records never carry layers 2 and 3. The sample rate is 42.48 kHz, the soundbar's own. Details: [docs/PROTOCOL.md](docs/PROTOCOL.md) (the audio coding), [docs/CODE.md](docs/CODE.md) "Refinement layers".
-- **Status.** Tested on air with a HW-Q990F. The DAC output is checked by its clock and by bit-exact decoding; a long listen through a DAC and speaker is next.
+- **Status.** Tested on air with a HW-Q990F; a HW-Q930F recording decodes unchanged. The DAC output is checked by its clock and by bit-exact decoding; a long listen through a DAC and speaker is next.
 
 ## Scope
 
